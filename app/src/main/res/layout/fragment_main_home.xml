@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/constraintLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <fragment
+        android:id="@+id/map_fragment"
+        android:name="com.naver.maps.map.MapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/llRewordTop"
+        android:layout_width="match_parent"
+        android:background="@drawable/bg_e6ffffff_r12"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="36dp"
+        android:layout_marginEnd="12dp"
+        android:orientation="vertical"
+        android:minHeight="75dp"
+        android:gravity="center"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_marginStart="11dp"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:layout_marginEnd="11dp"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textSize="15dp"
+                android:textColor="#222222"
+                android:text="오늘의 리워드 획득 미션"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtRemainPoint"
+                android:paddingStart="5dp"
+                android:paddingEnd="5dp"
+                android:minHeight="27dp"
+                android:minWidth="176dp"
+                android:gravity="center_vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_progress_bar2"
+                android:textSize="15dp"
+                android:textColor="#ffffff"
+                tools:text="오늘 남은 지도 포인트 12P >"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+        <FrameLayout
+            android:layout_marginTop="6dp"
+            android:layout_marginStart="11dp"
+            android:layout_marginEnd="11dp"
+            android:layout_width="match_parent"
+            android:layout_marginBottom="10dp"
+            android:layout_height="wrap_content">
+
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_gravity="center"
+                android:background="#e8e8e8"/>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+
+                <include
+                    android:id="@+id/viewReword1"
+                    layout="@layout/view_today_reword"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content" />
+
+                <include
+                    android:id="@+id/viewReword2"
+                    layout="@layout/view_today_reword"
+                    android:layout_marginStart="6dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content" />
+                <include
+                    android:id="@+id/viewReword3"
+                    layout="@layout/view_today_reword"
+                    android:layout_marginStart="6dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content" />
+                <include
+                    android:id="@+id/viewReword4"
+                    layout="@layout/view_today_reword"
+                    android:layout_marginStart="6dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content" />
+                <include
+                    android:id="@+id/viewReword5"
+                    layout="@layout/view_today_reword"
+                    android:layout_marginStart="6dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content" />
+                <include
+                    android:id="@+id/viewReword6"
+                    layout="@layout/view_today_reword"
+                    android:layout_marginStart="6dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content" />
+                <include
+                    android:id="@+id/viewReword7"
+                    layout="@layout/view_today_reword"
+                    android:layout_marginStart="6dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content" />
+                <include
+                    android:id="@+id/viewReword8"
+                    layout="@layout/view_today_reword"
+                    android:layout_marginStart="6dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content" />
+                <include
+                    android:id="@+id/viewReword9"
+                    layout="@layout/view_today_reword"
+                    android:layout_marginStart="6dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content" />
+                <include
+                    android:id="@+id/viewReword10"
+                    layout="@layout/view_today_reword"
+                    android:layout_marginStart="6dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content" />
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+        </FrameLayout>
+
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_marginTop="10dp"
+        app:layout_constraintTop_toBottomOf="@id/llRewordTop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/listExplorationIngPet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/llTop"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="36dp"
+        android:layout_marginEnd="12dp"
+        android:background="@drawable/bg_e6ffffff_r12"
+        android:gravity="center_vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/llPedometerGo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/img_point_01" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtReceiveAblePoint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="3dp"
+                android:fontFamily="@font/pretendard_bold"
+                android:text="만보기 0P"
+                android:textColor="#222222"
+                android:textSize="15dp" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:background="@drawable/btn_arrow_01" />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:background="@drawable/icon_user" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtTodayUserStepCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:fontFamily="@font/pretendard_regular"
+            android:gravity="end"
+            android:textColor="#666666"
+            android:textSize="13dp" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:layout_marginStart="20dp"
+            android:background="@drawable/ico_pet_01" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtTodayPetStepCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="12dp"
+            android:fontFamily="@font/pretendard_regular"
+            android:gravity="end"
+            android:textColor="#666666"
+            android:textSize="13dp" />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_marginBottom="18dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginStart="12dp"
+            android:gravity="center_vertical"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/listIngPet"
+                    android:layout_gravity="end"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal" />
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:gravity="center_vertical"
+                android:layout_height="wrap_content">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/llMyLocation"
+                    android:layout_width="38dp"
+                    android:layout_height="38dp"
+                    app:cardCornerRadius="50dp">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:layout_gravity="center"
+                        android:background="@drawable/btn_location" />
+
+                </androidx.cardview.widget.CardView>
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1"/>
+
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/imgMainChristmasBell"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:visibility="gone"
+                    android:background="@drawable/ic_main_christmasbell"
+                    />
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/imgExploration"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:background="@drawable/ic_main_exploration"
+                    />
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/imgMainFoot"
+                    android:layout_width="64dp"
+                    android:layout_height="64dp"
+                    android:background="@drawable/ic_main_foot2"
+                    />
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.univer.catchit.view.screen.view.SendPetPopupView
+                android:id="@+id/viewSendPetPopup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <com.univer.catchit.view.screen.view.SendExplorationPetPopupView
+                android:id="@+id/viewSendExplorationPetPopup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <com.univer.catchit.view.screen.view.SendExplorationDeatilPopupView
+                android:id="@+id/viewSendExplorationDetailPopup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+
+
+            <com.univer.catchit.view.screen.view.UserFootPointPopupView
+                android:id="@+id/viewUserFootPointPopup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <com.univer.catchit.view.screen.view.SendingPetPopupView
+                android:id="@+id/viewSendingPetPopup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <com.univer.catchit.view.screen.view.PetPointPopupView
+                android:id="@+id/viewPetPointPopup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <com.univer.catchit.view.screen.view.SendPetSelectPopupView
+                android:id="@+id/viewSendPetSelectPopup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <com.univer.catchit.view.screen.view.RewordObtainMissionView
+                android:id="@+id/viewRewordObtainMissionPopup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <com.univer.catchit.view.screen.view.FootStatePopupView
+                android:id="@+id/viewFootStatePopup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/viewNoWithwalWelcome"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="12dp"
+                android:orientation="vertical"
+                app:cardCornerRadius="12dp">
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:paddingStart="15dp"
+                    android:paddingEnd="15dp">
+
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="70dp"
+                        android:layout_height="70dp"
+                        android:background="@drawable/img_character_04" />
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="15dp"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/pretendard_bold"
+                            android:text="다시 함께해서 기뻐요!"
+                            android:textColor="#222222"
+                            android:textSize="21dp" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/pretendard_regular"
+                            android:text="제가 열심히 포인트틀 모아 올게요."
+                            android:textColor="#666666"
+                            android:textSize="15dp" />
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            </androidx.cardview.widget.CardView>
+        </FrameLayout>
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+    <!--   -->
+    <com.univer.catchit.view.screen.view.SendAdPopupView
+        android:id="@+id/viewSendAdPopup"
+
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <com.univer.catchit.view.screen.view.SendAdPopupDetailView
+        android:id="@+id/viewSendAdPopupDetail"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/llRewordTop" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/llCardTodayCheck"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_margin="12dp"
+        android:visibility="gone"
+        app:cardCornerRadius="6dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#B3000000">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtToastMessage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:fontFamily="@font/pretendard_bold"
+                android:gravity="center"
+                android:textColor="#ffffff"
+                android:textSize="13dp"
+                tools:text="오늘 60P 더 받을 수 있어요. 포인트를 찾아보세요!" />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/llAdMarkerFinish"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_margin="12dp"
+        android:visibility="gone"
+        app:cardCornerRadius="6dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#B3000000">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:fontFamily="@font/pretendard_bold"
+                android:gravity="center"
+                android:text="영수증이 등록되었어요. 포인트는 하루 뒤에 적립돼요!"
+                android:textColor="#ffffff"
+                android:textSize="13dp" />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+    </androidx.cardview.widget.CardView>
+
+
+    <androidx.cardview.widget.CardView
+        android:visibility="gone"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/llCardSendPetPush"
+        android:layout_width="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="44dp"
+        app:cardElevation="5dp"
+        app:cardCornerRadius="20dp">
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:gravity="center"
+            android:layout_height="match_parent"
+            android:background="#FFFFFF">
+
+            <FrameLayout
+                android:id="@+id/llSendPetPush"
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                >
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/imgSendPetPush"
+                    android:layout_margin="1dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+            </FrameLayout>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtSendPetPush"
+                android:layout_marginStart="11dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16dp"
+                android:textColor="#0C7C7A"
+                android:fontFamily="@font/pretendard_semibold"
+                tools:text="디디가 리워드 위치로 출발했어요\n오전 01시 36분에 도착해요"/>
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

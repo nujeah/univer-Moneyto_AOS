@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/llContent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+
+
+
+
+    <FrameLayout
+        android:clickable="true"
+        android:layout_width="0dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_height="528dp">
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:background="@drawable/bg_ffffff_r25"
+            android:layout_margin="9dp"
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_gravity="bottom"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:gravity="center"
+            android:layout_height="420dp">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_marginTop="40dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:layout_height="wrap_content">
+
+                <com.github.ybq.android.spinkit.SpinKitView
+                    xmlns:app="http://schemas.android.com/apk/res-auto"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    style="@style/SpinKitView.Pulse"
+                    app:SpinKit_Color="#2ACCC8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:id="@+id/llAdView"
+                    android:layout_gravity="center"
+                    android:layout_width="320dp"
+                    android:layout_height="50dp"/>
+
+            </FrameLayout>
+
+
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_weight="1">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/imgPetPresentReword"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:visibility="gone"
+                        android:layout_marginTop="15dp"
+                        android:layout_marginBottom="15dp"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        android:background="@drawable/img_point_large"
+                        app:layout_constraintDimensionRatio="1:1"/>
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/imgPetPresentReword2"
+                        android:layout_width="0dp"
+                        android:visibility="gone"
+                        android:layout_height="0dp"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintDimensionRatio="1:1"/>
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtPetPresentReword"
+                    android:layout_width="match_parent"
+                    android:fontFamily="@font/lineseedsansskr_bold"
+                    android:textSize="20dp"
+                    android:textColor="#191E28"
+                    android:gravity="center"
+                    android:text="15포인트 받았어요"
+                    android:layout_height="wrap_content"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtPetPresentReword2"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center"
+                    android:layout_width="match_parent"
+                    android:fontFamily="@font/lineseedsansskr_bold"
+                    android:textSize="20dp"
+                    android:textColor="#2CAFAC"
+                    android:layout_height="wrap_content"/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:visibility="gone"
+                    android:id="@+id/llBonusPoint"
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="9dp"
+                    android:gravity="center"
+                    android:layout_height="wrap_content"
+                    >
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:background="@drawable/img_point_01"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtBonusPoint"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:textSize="16dp"
+                        android:layout_marginStart="5dp"
+                        tools:text="500P도 함께 받았어요"
+                        android:textColor="#191E28"/>
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_marginTop="60dp"
+                android:layout_width="match_parent"
+                android:layout_marginBottom="16dp"
+                android:layout_height="50dp">
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtCancel"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="5dp"
+                    android:layout_height="match_parent"
+                    android:fontFamily="@font/lineseedsansskr_bold"
+                    android:textSize="15dp"
+                    android:background="@drawable/bg_f3f4f6_r14"
+                    android:textColor="#4E5A67"
+                    android:gravity="center"/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:id="@+id/txtConfirm"
+                    android:layout_width="0dp"
+                    android:layout_marginStart="5dp"
+                    android:background="@drawable/bg_2accc8_r14"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:layout_weight="1">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:visibility="gone"
+                        android:background="@drawable/ico_play" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="6dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:textSize="15dp"
+                        android:textColor="#ffffff"
+                        android:gravity="center"
+                        android:text="추가 선물 뽑기"/>
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/imgPresentNotification"
+            android:visibility="gone"
+            android:layout_marginEnd="9dp"
+            android:layout_width="202dp"
+            android:layout_height="132dp"
+            android:layout_gravity="end"
+            android:background="@drawable/img_pat_reword_point"/>
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/imgAttend10Notification"
+            android:layout_marginEnd="9dp"
+            android:visibility="gone"
+            android:layout_width="202dp"
+            android:layout_height="132dp"
+            android:layout_gravity="end"
+            android:background="@drawable/img_attend10_notification"/>
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/imgAttend30Notification"
+            android:layout_marginEnd="9dp"
+            android:visibility="gone"
+            android:layout_width="202dp"
+            android:layout_height="132dp"
+            android:layout_gravity="end"
+            android:background="@drawable/img_attend30_notification"/>
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_marginEnd="9dp"
+            android:id="@+id/imgAttend20Notification"
+            android:visibility="gone"
+            android:layout_width="208dp"
+            android:layout_height="132dp"
+            android:layout_gravity="end"
+            android:background="@drawable/img_attend20_notification"/>
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_marginEnd="9dp"
+            android:id="@+id/imgAttend20Notification1Cycle"
+            android:visibility="gone"
+            android:layout_width="200dp"
+            android:layout_height="137dp"
+            android:layout_gravity="end"
+            android:background="@drawable/img_attend20_notification_1cycle"/>
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_marginEnd="9dp"
+            android:id="@+id/imgCloseNessNotification"
+            android:visibility="gone"
+            android:layout_width="202dp"
+            android:layout_height="132dp"
+            android:layout_gravity="end"
+            android:background="@drawable/img_closeness_notification"/>
+    </FrameLayout>
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

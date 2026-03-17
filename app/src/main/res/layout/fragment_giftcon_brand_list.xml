@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedScrollView"
+        android:fillViewport="true"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:visibility="gone"
+                android:id="@+id/llRecentOrderInfo"
+                android:layout_width="match_parent"
+                android:layout_marginTop="20dp"
+                android:orientation="vertical"
+                android:layout_height="wrap_content">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="match_parent"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginEnd="20dp"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_extrabold"
+                    android:textSize="18dp"
+                    android:textColor="#353D4A"
+                    android:text="최근 구매한 적 있는 상품"/>
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_marginTop="20dp"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginBottom="25dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="94dp">
+
+
+                    <com.univer.catchit.view.custom.RadiusImageView
+                        app:riCornerRadius="12dp"
+                        android:id="@+id/imgRecentGiftcon"
+                        android:layout_width="94dp"
+                        android:layout_height="94dp"/>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="0dp"
+                        android:layout_marginStart="14dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:gravity="center_vertical"
+                        android:layout_weight="1">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtRecentBrandName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:textSize="14dp"
+                            tools:text="스타벅스"
+                            android:textColor="#515966"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:singleLine="true"
+                            android:layout_marginTop="3dp"
+                            android:id="@+id/txtRecentProductName"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:textSize="14dp"
+                            tools:text="아이스 아메리카노 Tall 1잔"
+                            android:textColor="#515966"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtRecentProductPoint"
+                            android:layout_marginTop="3dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/pretendard_extrabold"
+                            android:textSize="18dp"
+                            android:textColor="#353D4A"
+                            tools:text="5,500P"/>
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:layout_height="14dp"
+                    android:background="#F3F4F6"/>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:fontFamily="@font/pretendard_extrabold"
+                android:textSize="16dp"
+                android:text="브랜드"
+                android:textColor="#353D4A"
+                />
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/listGiftcon"
+                android:layout_width="match_parent"
+                android:layout_marginTop="20dp"
+                android:layout_height="wrap_content">
+            </androidx.recyclerview.widget.RecyclerView>
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.core.widget.NestedScrollView>
+
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

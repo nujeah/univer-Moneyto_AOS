@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llContent"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+
+
+    <androidx.cardview.widget.CardView
+        android:clickable="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:layout_width="0dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        app:cardCornerRadius="12dp"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+
+            <FrameLayout
+                android:id="@+id/llTotalAdView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+
+                <com.github.ybq.android.spinkit.SpinKitView
+                    xmlns:app="http://schemas.android.com/apk/res-auto"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    style="@style/SpinKitView.Pulse"
+                    app:SpinKit_Color="#2ACCC8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:id="@+id/llAdView"
+                    android:layout_width="320dp"
+                    android:layout_height="50dp"
+                    android:layout_gravity="center"/>
+
+
+
+            </FrameLayout>
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:paddingTop="30dp"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_height="wrap_content">
+
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtProductBrandTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_regular"
+                    android:textSize="15dp"
+                    android:textColor="#999999"
+                    android:gravity="center_horizontal"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtProductName"
+                    android:layout_marginTop="7dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_bold"
+                    android:textSize="20dp"
+                    android:textColor="#222222"
+                    android:gravity="center"/>
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="20dp"
+                    android:padding="20dp"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_f8f8f8_r12"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:gravity="center_vertical"
+                        android:layout_height="wrap_content">
+
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/pretendard_bold"
+                            android:textSize="15dp"
+                            android:textColor="#222222"
+                            android:text="가격"/>
+
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:background="@drawable/img_point_04"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtProductPoint"
+                            android:layout_marginStart="4dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/pretendard_bold"
+                            android:textSize="15dp"
+                            android:textColor="#222222"
+                            android:gravity="end"/>
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginTop="15dp"
+                        android:background="#dedede"/>
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_marginTop="14dp"
+                        android:layout_width="match_parent"
+                        android:gravity="center_vertical"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/pretendard_regular"
+                            android:textSize="13dp"
+                            android:textColor="#999999"
+                            android:text="현재 포인트"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtTotalPoint"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/pretendard_regular"
+                            android:textSize="13dp"
+                            android:textColor="#222222"
+                            android:gravity="end"/>
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_marginTop="13dp"
+                        android:layout_width="match_parent"
+                        android:gravity="center_vertical"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/pretendard_regular"
+                            android:textSize="13dp"
+                            android:textColor="#999999"
+                            android:text="잔여 포인트"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtAfterRemainPoint"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/pretendard_regular"
+                            android:textSize="13dp"
+                            android:textColor="#222222"
+                            android:gravity="end"/>
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:id="@+id/llPointEnough"
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginBottom="15dp"
+                    android:gravity="center"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textSize="12dp"
+                        android:textColor="#666666"
+                        android:gravity="center_horizontal"
+                        android:text="포인트 더 넉넉하게 넣어두고 싶다면?"/>
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:layout_marginStart="2dp"
+                        android:background="@drawable/btn_arrow_03"/>
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtNoEnoughPoint"
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="30dp"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/lineseedsansskr_bold"
+                    android:textSize="13dp"
+                    android:textColor="#222222"
+                    android:gravity="center_horizontal"
+                    tools:text="1,300P만 더 추가하면 살 수 있어요."/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:id="@+id/llPointEnoughBtn"
+                android:visibility="gone"
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:orientation="vertical"
+                android:layout_height="wrap_content">
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#dedede"/>
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp">
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtCancel"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="match_parent"
+                        android:fontFamily="@font/pretendard_bold"
+                        android:textSize="15dp"
+                        android:text="구매취소"
+                        android:textColor="#222222"
+                        android:gravity="center"/>
+
+                    <View
+                        android:id="@+id/viewDiv"
+                        android:layout_width="1dp"
+                        android:layout_height="match_parent"
+                        android:background="#dedede"/>
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtConfirm"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:text="구매하기"
+                        android:background="#2accc8"
+                        android:layout_height="match_parent"
+                        android:fontFamily="@font/pretendard_bold"
+                        android:textSize="15dp"
+                        android:textColor="#ffffff"
+                        android:gravity="center"/>
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtPointPaymentGo"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="20dp"
+                android:layout_height="50dp"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textSize="15dp"
+                android:textColor="#ffffff"
+                android:gravity="center"
+                android:background="@drawable/btn_common"
+                android:text="포인트 충전하기"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtPointNoEnough"
+                android:visibility="gone"
+                tools:visibility="visible"
+                android:layout_width="match_parent"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="20dp"
+                android:layout_height="50dp"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textSize="16dp"
+                android:textColor="#B4B8C0"
+                android:gravity="center"
+                android:background="@drawable/bg_pet_small"
+                android:text="포인트가 부족해요"/>
+
+
+
+
+
+
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

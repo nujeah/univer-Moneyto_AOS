@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/llContent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    >
+
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/llTutorialBottom"
+        app:cardElevation="20dp"
+        android:layout_width="match_parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_height="232dp">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="match_parent">
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_weight="1">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtTutorialTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_bold"
+                    android:textSize="20dp"
+                    android:textColor="#222222"
+                    android:lineSpacingExtra="6dp"
+                    android:gravity="center"
+                    tools:text="{유저 이름}님, 처음 오셨군요.\n정말 반가워요! "/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtTutorialSubTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_regular"
+                    android:textSize="15dp"
+                    android:textColor="#666666"
+                    android:lineSpacingExtra="5dp"
+                    android:layout_marginTop="13dp"
+                    android:gravity="center"
+                    tools:text="머니또를 쉽게 즐길 수 있도록 도와드릴게요. "/>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:id="@+id/llPageControll"
+                    android:visibility="invisible"
+                    android:layout_width="match_parent"
+                    android:layout_marginStart="30dp"
+                    android:layout_marginEnd="30dp"
+                    android:layout_marginBottom="30dp"
+                    android:gravity="center"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtPrev"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/pretendard_bold"
+                        android:textSize="15dp"
+                        android:textColor="#2cafac"
+                        android:text="이전"/>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/imgIndicator1"
+                            android:layout_width="6dp"
+                            android:layout_height="6dp"
+                            android:background="@drawable/bg_indicator_oval"/>
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/imgIndicator2"
+                            android:layout_width="6dp"
+                            android:layout_height="6dp"
+                            android:layout_marginStart="5dp"
+                            android:background="@drawable/bg_indicator_oval"/>
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/imgIndicator3"
+                            android:layout_width="6dp"
+                            android:layout_height="6dp"
+                            android:layout_marginStart="5dp"
+                            android:background="@drawable/bg_indicator_oval"/>
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/imgIndicator4"
+                            android:layout_width="6dp"
+                            android:layout_height="6dp"
+                            android:layout_marginStart="5dp"
+                            android:background="@drawable/bg_indicator_oval"/>
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/imgIndicator5"
+                            android:layout_width="6dp"
+                            android:layout_height="6dp"
+                            android:layout_marginStart="5dp"
+                            android:background="@drawable/bg_indicator_oval"/>
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/imgIndicator6"
+                            android:layout_width="6dp"
+                            android:layout_height="6dp"
+                            android:layout_marginStart="5dp"
+                            android:background="@drawable/bg_indicator_oval"/>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtNext"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/pretendard_bold"
+                        android:textSize="15dp"
+                        android:textColor="#2cafac"
+                        android:gravity="end"
+                        android:text="다음"/>
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/llLastPageMainGo"
+                    android:visibility="invisible"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:fontFamily="@font/pretendard_bold"
+                    android:textSize="15dp"
+                    android:background="@drawable/btn_bottom_common"
+                    android:textColor="#ffffff"
+                    android:gravity="center"
+                    android:text="머니또 펫 고르러 가기"/>
+            </FrameLayout>
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.cardview.widget.CardView>
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/imgTutorial"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintDimensionRatio="0.68:1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/llTutorialBottom">
+
+
+
+
+    </androidx.appcompat.widget.AppCompatImageView>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

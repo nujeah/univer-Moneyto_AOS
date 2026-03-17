@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llContent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="9dp"
+        android:layout_marginEnd="9dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/bg_ffffff_r25"
+        android:clickable="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="21dp"
+            android:layout_marginEnd="16dp"
+            android:fontFamily="@font/lineseedsansskr_bold"
+            android:lineSpacingExtra="5dp"
+            android:text="보너스 미션!\n펫 친밀도 200이 되면 100P 받아요"
+            android:textColor="#191E28"
+            android:textSize="20dp" />
+
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="3dp"
+            android:background="@drawable/img_point03_have_pet" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtClosenessMissionContent2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="30일 안에 친밀도 200 채우면 성공!"
+            android:layout_marginTop="1dp"
+            android:fontFamily="@font/lineseedsansskr_bold"
+            android:gravity="center"
+            android:background="@drawable/bg_fed336_r12"
+            android:minWidth="239dp"
+            android:minHeight="29dp"
+            android:textColor="#ffffff"
+            android:textSize="14dp" />
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="17dp"
+            android:layout_width="match_parent"
+            android:gravity="center_vertical"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="15dp"
+                android:background="@drawable/img_green_check"
+                android:layout_height="15dp"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_marginStart="6dp"
+                android:text="보너스 미션이 등장했어요!"
+                android:layout_marginTop="1dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textColor="#222222"
+                android:textSize="15dp" />
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="3dp"
+            android:layout_width="match_parent"
+            android:gravity="center_vertical"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="15dp"
+                android:gravity="center"
+                android:layout_height="match_parent">
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="match_parent"
+                    android:background="#E7E7E7"/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_marginStart="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lineseedsansskr_regular"
+                android:textColor="#222222"
+                android:text="축하해요! 펫 친밀도 미션을 모두 성공했어요.\n다음 친밀도 미션이 등장하기 전까지 보너스 단계 성공하고 보상을 받을 수 있어요."
+                android:lineSpacingExtra="5dp"
+                android:textSize="12dp" />
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="14dp"
+            android:layout_width="match_parent"
+            android:gravity="center_vertical"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="15dp"
+                android:background="@drawable/img_green_check"
+                android:layout_height="15dp"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_marginStart="6dp"
+                android:text="펫 친밀도는 펫을 쓰다듬을 때마다 올라요."
+                android:layout_marginTop="1dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textColor="#222222"
+                android:textSize="15dp" />
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="3dp"
+            android:layout_width="match_parent"
+            android:gravity="center_vertical"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="15dp"
+                android:gravity="center"
+                android:layout_height="match_parent">
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="match_parent"
+                    android:background="#E7E7E7"/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:text="펫마다 하루 최대 네 번까지 올릴 수 있고, 네 번째에 가장 많이 올라요. 단, 펫을 한 번도 쓰다듬지 않은 날에는 친밀도가 떨어져요."
+                android:layout_marginStart="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lineseedsansskr_regular"
+                android:textColor="#222222"
+                android:lineSpacingExtra="5dp"
+                android:textSize="12dp" />
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="14dp"
+            android:layout_width="match_parent"
+            android:gravity="center_vertical"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="15dp"
+                android:background="@drawable/img_green_check"
+                android:layout_height="15dp"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_marginStart="6dp"
+                android:text="친밀도 미션에 실패해도 다시 도전할 수 있어요."
+                android:layout_marginTop="1dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textColor="#222222"
+                android:textSize="15dp" />
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="3dp"
+            android:layout_width="match_parent"
+            android:gravity="center_vertical"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="15dp"
+                android:gravity="center"
+                android:layout_height="match_parent">
+
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="match_parent"
+                    android:background="#E7E7E7"/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:text="펫 친밀도 도전의 남은 도전일 수가 모두 지나면 다시 도전할 수 있어요."
+                android:layout_marginStart="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lineseedsansskr_regular"
+                android:textColor="#222222"
+                android:lineSpacingExtra="5dp"
+                android:textSize="12dp" />
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtConfirm"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/btn_common_r15"
+            android:fontFamily="@font/lineseedsansskr_bold"
+            android:gravity="center"
+            android:text="확인했어요"
+            android:textColor="#ffffff"
+            android:textSize="15dp" />
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

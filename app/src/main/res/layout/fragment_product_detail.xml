@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+
+    <include
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/imgProduct"
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+
+                    app:layout_constraintDimensionRatio="1:1"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:padding="20dp"
+                android:layout_width="match_parent"
+                android:orientation="vertical"
+                android:layout_height="wrap_content">
+
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:id="@+id/llBrandInfo"
+                    android:layout_marginBottom="7dp"
+                    android:layout_width="match_parent"
+                    android:gravity="center_vertical"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtBrandName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/pretendard_regular"
+                        android:textSize="14dp"
+                        android:textColor="#999999"
+                        tools:text="스타벅스"/>
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:layout_marginStart="2dp"
+                        android:background="@drawable/btn_arrow_03"/>
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtProductName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_regular"
+                    android:textSize="19dp"
+                    android:textColor="#222222"
+                    tools:text="아이스 아메리카노 Tall 1잔"/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="7dp"
+                    android:gravity="center_vertical"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:id="@+id/imgPoint"
+                        android:visibility="gone"
+                        android:layout_width="26dp"
+                        android:layout_marginEnd="2dp"
+                        android:layout_height="26dp"
+                        android:background="@drawable/img_point_04"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtProductPoint"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:textSize="19dp"
+                        android:textColor="#222222"
+                        tools:text="5,500P"/>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:id="@+id/llPriceInfo"
+                        android:visibility="gone"
+                        android:layout_width="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:gravity="center"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:background="@drawable/img_won"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtPrice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:textSize="18dp"
+                            android:textColor="#222222"
+                            tools:text="700원"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:visibility="gone"
+                            android:id="@+id/txtOrgPrice"
+                            android:layout_width="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:textSize="14dp"
+                            android:textColor="#999999"
+                            tools:text="1500원"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:visibility="gone"
+                            android:id="@+id/txtPriceTipComment"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:textStyle="normal"
+                            android:textSize="10dp"
+                            android:textColor="#ff5c00"
+                            tools:text="새해 특별 할인가"/>
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                <View
+                    android:layout_marginTop="20dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="2dp"
+                    android:background="@drawable/bg_dash_line"
+                    android:layerType="software" />
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:id="@+id/llPetPaymentWarning"
+                    android:visibility="gone"
+                    android:layout_marginTop="20dp"
+                    android:layout_width="match_parent"
+                    android:gravity="center_vertical"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:background="@drawable/ico_calender"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_marginTop="1dp"
+                        android:layout_marginStart="5dp"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textSize="13dp"
+                        android:textColor="#222222"
+                        android:text="유의사항"/>
+
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:duplicateParentState="true"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:background="@drawable/btn_up_and_down"/>
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:id="@+id/llPetPaymentWarningDetail"
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@drawable/bg_dash_line"
+                        android:layerType="software" />
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:paddingTop="6dp"
+                        android:paddingBottom="10dp"
+                        android:paddingStart="13dp"
+                        android:paddingEnd="13dp"
+                        android:orientation="vertical"
+                        android:layout_height="wrap_content"
+                        android:background="#F8F8F8">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:minHeight="18dp"
+                            android:textSize="12dp"
+                            android:textColor="#9295A1"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:text="환불 규정"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="8dp"
+                            android:layout_height="wrap_content"
+                            android:textSize="10dp"
+                            android:textColor="#9295A1"
+                            android:lineSpacingExtra="5dp"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:text="유료 콘텐츠를 구매한 회원은 구매일로부터 7일 이내에 환불을 할 수 있습니다.\n\n단, 다음에 해당하는 경우에는 환불할 수 없습니다."/>
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:layout_width="3dp"
+                                android:layout_height="3dp"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginStart="10dp"
+                                android:background="@drawable/bg_9295a1_oval" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="7dp"
+                                android:fontFamily="@font/lineseedsansskr_regular"
+                                android:lineSpacingExtra="5dp"
+                                android:text="구매 즉시 사용되거나 적용되는 유료 콘텐츠"
+                                android:textColor="#9295A1"
+                                android:textSize="10dp" />
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:layout_width="3dp"
+                                android:layout_height="3dp"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="5dp"
+                                android:background="@drawable/bg_9295a1_oval" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="7dp"
+                                android:fontFamily="@font/lineseedsansskr_regular"
+                                android:lineSpacingExtra="5dp"
+                                android:text="추가혜택이 제공되는 경우에 그 추가 혜택이 사용된 콘텐츠"
+                                android:textColor="#9295A1"
+                                android:textSize="10dp" />
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:layout_width="3dp"
+                                android:layout_height="3dp"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="5dp"
+                                android:background="@drawable/bg_9295a1_oval" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="7dp"
+                                android:fontFamily="@font/lineseedsansskr_regular"
+                                android:lineSpacingExtra="5dp"
+                                android:text="구매행위를 사용으로 볼 수 있거나 구매 시 효용이 결정되는 콘텐츠의 구매행위가 있는 경우"
+                                android:textColor="#9295A1"
+                                android:textSize="10dp" />
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:background="@drawable/bg_dash_line"
+                        android:layerType="software" />
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_marginTop="20dp"
+                    android:layout_width="match_parent"
+                    android:gravity="center_vertical"
+                    android:layout_height="wrap_content">
+
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="16dp"
+                        android:visibility="invisible"
+                        android:layout_height="16dp"
+                        android:background="@drawable/ico_calender"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtProductExpireDate"
+                        android:visibility="invisible"
+                        android:layout_marginStart="9dp"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/pretendard_regular"
+                        android:textSize="14dp"
+                        android:textColor="#222222"
+                        tools:text="유효기간 : 366일"/>
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtProductWarningComment"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/pretendard_regular"
+                        android:textSize="13dp"
+                        android:textColor="#999999"
+                        android:gravity="end"
+                        android:text="유의사항"/>
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.core.widget.NestedScrollView>
+
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:visibility="gone"
+        android:id="@+id/txtProductPaymentGo"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="30dp"
+        android:fontFamily="@font/pretendard_bold"
+        android:textSize="15dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:textColor="#ffffff"
+        android:background="@drawable/btn_common"
+        android:gravity="center"
+        android:text="구매하기"/>
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/llPetPaymentButton"
+        android:layout_width="match_parent"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="30dp"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtProductPointPaymentGo"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="30dp"
+            android:layout_height="50dp"
+            android:fontFamily="@font/pretendard_bold"
+            android:textSize="15dp"
+            android:textColor="#2accc8"
+            android:background="@drawable/btn_common_line"
+            android:gravity="center"
+            android:text="포인트로 구매"/>
+
+        <FrameLayout
+            android:id="@+id/llProductPricePaymentGo"
+            android:visibility="gone"
+            android:layout_width="0dp"
+            android:layout_marginStart="10dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtProductPricePaymentGo"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="30dp"
+                android:fontFamily="@font/pretendard_bold"
+                android:textSize="15dp"
+                android:textColor="#ffffff"
+                android:background="@drawable/btn_common"
+                android:gravity="center"
+                android:text="캐시로 바로 구매"/>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:visibility="gone"
+                android:id="@+id/llPriceTip"
+                android:layout_width="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:background="@drawable/img_bubble2_9"
+                android:gravity="center"
+                android:layout_marginTop="10dp"
+                android:layout_height="40dp">
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="wrap_content"
+                    android:gravity="center"
+                    android:layout_height="match_parent">
+
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:background="@drawable/icon_time"/>
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="2dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/pretendard_bold"
+                        android:textSize="12dp"
+                        android:textColor="#ff5c00"
+                        android:text="할인이 곧 끝나요!"/>
+
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+        </FrameLayout>
+
+
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

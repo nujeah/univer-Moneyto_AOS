@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/llContent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_height="match_parent">
+
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_marginStart="20dp"
+        android:orientation="vertical"
+        android:layout_marginEnd="20dp"
+        android:layout_height="match_parent">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_bold"
+            android:layout_marginTop="56dp"
+            android:textSize="24dp"
+            android:textColor="#ffffff"
+            android:text="내가 받을 펫 선택하기"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/listPet"
+            android:layout_width="match_parent"
+            android:layout_marginTop="18dp"
+            tools:listitem="@layout/item_invite_select_pet"
+            tools:itemCount="5"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+        </androidx.recyclerview.widget.RecyclerView>
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtPrev"
+            android:layout_marginTop="50dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/bg_trans_line"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:fontFamily="@font/pretendard_bold"
+            android:textSize="15dp"
+            android:textColor="#ffffff"
+            android:gravity="center"
+            android:text="이전"/>
+
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

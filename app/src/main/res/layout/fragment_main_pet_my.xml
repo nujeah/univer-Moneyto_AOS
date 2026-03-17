@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="14dp"
+        android:background="#F3F4F6"/>
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="41dp">
+
+        <FrameLayout
+            android:id="@+id/llTab1"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent">
+
+
+            <View
+                android:id="@+id/viewTab1"
+                android:layout_width="57dp"
+                android:layout_height="2dp"
+                android:layout_gravity="bottom|center"
+                android:background="@drawable/bg_2accc8_r2"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtTab1"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:layout_marginTop="2dp"
+                android:duplicateParentState="true"
+                android:layout_width="57dp"
+                android:layout_height="match_parent"
+                android:fontFamily="@font/lineseedsansskr_regular"
+                android:text="펫 정보"
+                android:textColor="@color/txt_b_6b7784_s_333d4b"
+                android:textSize="18dp" />
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/llTab2"
+            android:layout_width="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_height="match_parent">
+
+
+            <View
+                android:id="@+id/viewTab2"
+                android:layout_width="74dp"
+                android:layout_height="2dp"
+                android:layout_gravity="bottom|center"
+                android:background="@drawable/bg_2accc8_r2"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtTab2"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:duplicateParentState="true"
+                android:layout_width="74dp"
+                android:layout_marginTop="2dp"
+                android:layout_height="match_parent"
+                android:fontFamily="@font/lineseedsansskr_regular"
+                android:text="펫 키우기"
+                android:textColor="@color/txt_b_6b7784_s_333d4b"
+                android:textSize="18dp" />
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/llTab3"
+            android:layout_width="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_height="match_parent">
+
+
+            <View
+                android:id="@+id/viewTab3"
+                android:layout_width="74dp"
+                android:layout_height="2dp"
+                android:layout_gravity="bottom|center"
+                android:background="@drawable/bg_2accc8_r2"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtTab3"
+                android:duplicateParentState="true"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:layout_marginTop="2dp"
+                android:layout_width="74dp"
+                android:layout_height="match_parent"
+                android:fontFamily="@font/lineseedsansskr_regular"
+                android:text="펫 꾸미기"
+                android:textColor="@color/txt_b_6b7784_s_333d4b"
+                android:textSize="18dp" />
+
+        </FrameLayout>
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#EDEDED"/>
+
+
+    <FrameLayout
+        android:id="@+id/llBottomContent2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+    </FrameLayout>
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

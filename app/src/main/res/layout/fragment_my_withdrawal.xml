@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+    <include
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_marginTop="30dp"
+                android:layout_width="match_parent"
+                android:gravity="center_vertical"
+                android:layout_height="wrap_content">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="48dp"
+                    android:layout_height="80dp"
+                    android:background="@drawable/img_deer_03"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtWithdrawalTitle"
+                    android:layout_marginStart="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_bold"
+                    android:textSize="26dp"
+                    android:textColor="#222222"
+                    android:lineSpacingExtra="6dp"
+                    android:text="{유저 이름}님\n정말 떠나시려고요..?"/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_marginTop="30dp"
+                android:background="@drawable/bg_8de5db_r12"
+                android:paddingStart="15dp"
+                android:gravity="center_vertical"
+                android:paddingEnd="15dp"
+                android:layout_height="81dp">
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_regular"
+                    android:textSize="15dp"
+                    android:textColor="#0c7c7a"
+                    android:text="탈퇴 시 사라질 포인트"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtTotalPoint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_bold"
+                    android:textSize="18dp"
+                    android:textColor="#0c7c7a"
+                    android:gravity="end"/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_marginTop="10dp"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_2accc8_r12"
+                android:layout_height="81dp">
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_regular"
+                    android:textSize="15dp"
+                    android:textColor="#ffffff"
+                    android:text="지금까지 모은 포인트"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtTotalAccumulatePoint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_bold"
+                    android:textSize="18dp"
+                    android:textColor="#ffffff"
+                    android:gravity="end"/>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_marginTop="20dp"
+                android:layout_height="wrap_content">
+
+                <View
+                    android:layout_width="3dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_height="3dp"
+                    android:background="@drawable/bg_bbbbbb_oval">
+                </View>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtWithdrawalComment"
+                    android:layout_width="match_parent"
+                    android:layout_marginStart="7dp"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_regular"
+                    android:textSize="14dp"
+                    android:textColor="#222222"
+                    android:lineSpacingExtra="4dp"
+                    />
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_marginTop="15dp"
+                android:layout_height="wrap_content">
+
+                <View
+                    android:layout_width="3dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_height="3dp"
+                    android:background="@drawable/bg_bbbbbb_oval">
+                </View>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="match_parent"
+                    android:layout_marginStart="7dp"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_regular"
+                    android:textSize="14dp"
+                    android:textColor="#222222"
+                    android:lineSpacingExtra="4dp"
+                    android:text="계정을 삭제하면 지금까지 모아온 포인트, 펫 걸음수 등 모든 활동 정보가 삭제됩니다."/>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_marginTop="15dp"
+                android:layout_height="wrap_content">
+
+                <View
+                    android:layout_width="3dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_height="3dp"
+                    android:background="@drawable/bg_bbbbbb_oval">
+                </View>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="match_parent"
+                    android:layout_marginStart="7dp"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_regular"
+                    android:textSize="14dp"
+                    android:textColor="#222222"
+                    android:lineSpacingExtra="4dp"
+                    android:text="계정을 삭제하면 7일 간 재가입이 불가능합니다."/>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtWithdrawalStop"
+                android:layout_marginTop="60dp"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:fontFamily="@font/pretendard_bold"
+                android:textSize="15dp"
+                android:textColor="#ffffff"
+                android:gravity="center"
+                android:background="@drawable/btn_common"
+                android:text="머니또와 계속 함께할게요"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtWithdrawalContinueGo"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_marginBottom="30dp"
+                android:layout_height="50dp"
+                android:fontFamily="@font/pretendard_bold"
+                android:textSize="15dp"
+                android:textColor="#2accc8"
+                android:gravity="center"
+                android:background="@drawable/btn_common_line"
+                android:text="포인트 포기하고 탈퇴할래요"/>
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.core.widget.NestedScrollView>
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

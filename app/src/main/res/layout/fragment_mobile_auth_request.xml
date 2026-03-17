@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+    <include
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_height="2dp">
+
+        <View
+            android:id="@+id/viewIndicator"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:background="#2accc8"/>
+
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="40dp"
+        android:orientation="vertical"
+        android:layout_marginEnd="12dp"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtMobileAuthTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_semibold"
+            android:textSize="26dp"
+            android:textColor="#222222"
+            android:lineSpacingExtra="6dp"
+            android:text="본인확인을 위해\n휴대폰 번호를 입력해주세요."/>
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="match_parent"
+            android:layout_marginTop="20dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_regular"
+            android:textSize="13dp"
+            android:textColor="#666666"
+            android:text="휴대폰 번호"/>
+
+        <com.univer.catchit.view.custom.CustomEditView
+            android:id="@+id/viewMobile"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            app:isPhone="true"
+            app:hintTitle="휴대폰 번호"
+            android:layout_marginTop="4dp">
+        </com.univer.catchit.view.custom.CustomEditView>
+
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/txtConfirm"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:fontFamily="@font/pretendard_bold"
+        android:textSize="15dp"
+        android:textColor="#ffffff"
+        android:background="@drawable/btn_bottom_common"
+        android:gravity="center"
+        android:text="다음"/>
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llContent"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="6dp"
+        android:layout_marginEnd="12dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
+        android:layout_height="80dp">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:gravity="center_vertical"
+            android:layout_height="match_parent">
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1">
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="80dp"
+                        android:gravity="center"
+                        android:layout_height="80dp">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/imgAttendReword30Point"
+                            android:layout_width="54dp"
+                            android:visibility="gone"
+                            android:layout_height="56dp"
+                            android:background="@drawable/img_small_attend_reword3"/>
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/imgAttendReword1020"
+                            android:visibility="gone"
+                            android:layout_width="62dp"
+                            android:layout_height="62dp"
+                            android:background="@drawable/img_gift"/>
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:visibility="gone"
+                            android:id="@+id/imgAttendReword30Tino"
+                            android:layout_width="62dp"
+                            android:layout_height="66dp"
+                            android:background="@drawable/img_tino_pet"/>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:gravity="center_vertical"
+                        android:layout_weight="1">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtRewordTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:textSize="18dp"
+                            android:textColor="#222222"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtRewordDateTitle"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:textSize="13dp"
+                            android:textColor="#2CAFAC"/>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                <View
+                    android:id="@+id/viewBg"
+                    android:background="#88ffffff"
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                </View>
+            </FrameLayout>
+
+            
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtRewordReceiveFun"
+                android:layout_width="55dp"
+                android:layout_height="27dp"
+                android:layout_marginEnd="12dp"
+                android:gravity="center"
+                android:background="@drawable/bg_2accc8_r13_5"
+                android:textColor="@color/txt_b_ffffff_e_999999"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textSize="13dp"/>
+
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

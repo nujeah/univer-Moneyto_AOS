@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llContent"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="6dp"
+        android:layout_marginEnd="12dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="3dp"
+        android:layout_height="90dp">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="90dp"
+                android:layout_height="90dp">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/imgGiftcon"
+                    android:layout_width="match_parent"
+                    android:layout_margin="5dp"
+                    android:layout_height="match_parent"/>
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="0dp"
+                android:layout_marginStart="15dp"
+                android:layout_marginEnd="15dp"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center_vertical"
+                android:layout_weight="1">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtBrandName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_regular"
+                    android:textSize="12dp"
+                    android:textColor="#999999"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:singleLine="true"
+                    android:id="@+id/txtProductName"
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="4dp"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_bold"
+                    android:textSize="13dp"
+                    android:textColor="#222222"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtProductExpireDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_regular"
+                    android:layout_marginTop="6dp"
+                    android:textSize="11dp"
+                    android:textColor="#999999"/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+            
+            
+            <View
+                android:layout_width="2dp"
+                android:layout_height="match_parent"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:background="@drawable/bg_dash_line2"/>
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtStatusComment"
+                android:layout_width="70dp"
+                android:layout_height="match_parent"
+                android:fontFamily="@font/pretendard_bold"
+                android:textSize="12dp"
+                android:textColor="@color/txt_b_999999_s_1d9c99"
+                android:gravity="center"/>
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

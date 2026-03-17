@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:gravity="center"
+    android:layout_height="wrap_content">
+
+
+
+    <androidx.cardview.widget.CardView
+        android:visibility="visible"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/llCardReceivePoint"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        app:cardElevation="0dp"
+        app:cardCornerRadius="20dp">
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="wrap_content"
+            android:paddingStart="10dp"
+            android:paddingEnd="12dp"
+            android:gravity="center"
+            android:layout_height="match_parent"
+            android:background="#FFFFFF">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="20dp"
+                android:layout_marginStart="10dp"
+                android:layout_height="20dp"
+                android:background="@drawable/img_point_01"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtReceivePoint"
+                android:layout_marginStart="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16dp"
+                android:textColor="#0C7C7A"
+                android:fontFamily="@font/pretendard_semibold"
+                tools:text="만보기 포인트 100P 받았어요"/>
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

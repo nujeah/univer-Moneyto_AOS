@@ -1,0 +1,174 @@
+import java.text.DateFormat
+import java.text.SimpleDateFormat
+
+plugins {
+    id 'com.android.application'
+    id 'com.google.firebase.crashlytics'
+    id 'so.daro.m'
+}
+
+android {
+    namespace 'com.univer.catchit'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.univer.catchit"
+        minSdk 24
+        targetSdk 35
+        versionCode 94
+        versionName "7.6"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+    buildFeatures {
+        viewBinding = true
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    android.applicationVariants.all { variant ->
+        variant.outputs.all {
+            def applicationTitle = "moneyto"
+            def buildType = variant.buildType.name
+            DateFormat dateFormat = new SimpleDateFormat("YYYYMMdd")
+            def today = dateFormat.format(new Date())
+            outputFileName = "${applicationTitle}_${today}_c${variant.versionCode}_v${variant.versionName}_${buildType}.apk"
+        }
+    }
+    compileOptions {
+        coreLibraryDesugaringEnabled true
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+configurations.all {
+    resolutionStrategy {
+        // 🔒 lifecycle 전체를 2.6.1로 통일
+        force "androidx.lifecycle:lifecycle-runtime-ktx:2.6.1"
+        force "androidx.lifecycle:lifecycle-runtime-compose:2.6.1"
+        force "androidx.lifecycle:lifecycle-runtime:2.6.1"
+        force "androidx.lifecycle:lifecycle-process:2.6.1"
+        force "androidx.lifecycle:lifecycle-common:2.6.1"
+
+        // startup도 이 세대랑 맞는 버전으로
+        force "androidx.startup:startup-runtime:1.1.1"
+        // (1.2.0도 보통 호환되지만, 일단 1.1.1로 고정하는게 무난)
+    }
+}
+dependencies {
+
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.4'
+
+    implementation "androidx.lifecycle:lifecycle-runtime-compose:2.6.1"
+    // ⭐ lifecycle 2.6.1 라인 명시
+    implementation "androidx.lifecycle:lifecycle-runtime-ktx:2.6.1"
+    implementation "androidx.lifecycle:lifecycle-runtime:2.6.1"
+    implementation "androidx.lifecycle:lifecycle-process:2.6.1"
+    implementation "androidx.lifecycle:lifecycle-common:2.6.1"
+    implementation "androidx.startup:startup-runtime:1.1.1"
+
+    // (권장) fragment 최신 라인 명시(호환성 보강)
+    implementation "androidx.fragment:fragment:1.8.3"
+
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation "androidx.recyclerview:recyclerview:1.4.0"
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+    implementation "androidx.work:work-runtime:2.9.0"
+    //Retrofit
+    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.9.0'
+    implementation 'com.squareup.okhttp3:logging-interceptor:4.9.3'
+    implementation 'com.squareup.retrofit2:converter-scalars:2.9.0'
+
+    implementation 'org.greenrobot:eventbus:3.3.1'
+
+    // 이미지 로딩
+    implementation 'com.squareup.picasso:picasso:2.71828'
+
+    //
+    implementation 'com.google.firebase:firebase-messaging:24.0.0'
+    implementation "androidx.datastore:datastore-preferences:1.2.0"
+    implementation "androidx.datastore:datastore-core:1.2.0"
+
+    implementation 'io.reactivex.rxjava3:rxandroid:3.0.0'
+    implementation 'io.reactivex.rxjava3:rxjava:3.0.7'
+
+    implementation 'commons-io:commons-io:2.11.0'
+    implementation 'io.github.ParkSangGwon:tedpermission:2.3.0'
+
+    implementation "com.kakao.sdk:v2-user:2.9.0" // 카카오 로그인
+    implementation "com.kakao.sdk:v2-share:2.19.0"      // 카카오링크 (공유하기)
+    implementation 'com.naver.nid:naveridlogin-android-sdk:4.2.6'
+
+    implementation 'org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.2.5'
+    implementation "com.github.skydoves:balloon:1.3.0"
+    implementation 'com.naver.maps:map-sdk:3.23.0'
+//    implementation 'com.naver.maps:map-sdk:3.15.0'
+    implementation "com.google.android.gms:play-services-location:20.0.0"
+    implementation 'com.google.android.gms:play-services-auth-api-phone:17.4.0'
+    implementation 'com.google.firebase:firebase-dynamic-links:21.1.0'
+
+//    def exoplayer_version = '2.15.1'
+//    implementation "com.google.android.exoplayer:exoplayer-core:$exoplayer_version"
+//    implementation "com.google.android.exoplayer:exoplayer-ui:$exoplayer_version"
+//    implementation "com.google.android.exoplayer:exoplayer-hls:$exoplayer_version"
+
+
+    implementation 'me.leolin:ShortcutBadger:1.1.22@aar'
+
+    implementation 'com.github.chrisbanes.photoview:library:1.2.4'
+
+
+    // Import the BoM for the Firebase platform
+    implementation(platform("com.google.firebase:firebase-bom:32.7.1"))
+
+    // Add the dependencies for the Crashlytics and Analytics libraries
+    // When using the BoM, you don't specify versions in Firebase library dependencies
+    implementation("com.google.firebase:firebase-crashlytics")
+    implementation("com.google.firebase:firebase-analytics")
+
+
+    implementation 'com.google.zxing:core:3.5.2'
+    implementation 'com.journeyapps:zxing-android-embedded:4.3.0'
+    implementation 'com.github.hadibtf:SemiCircleArcProgressBar:1.1.1'
+    implementation 'com.google.android.gms:play-services-ads:24.5.0'
+    implementation 'com.mikhaellopez:circularprogressbar:3.1.0'
+    implementation 'com.google.android.gms:play-services-location:21.0.1'
+    implementation 'com.google.android.gms:play-services-auth:20.5.0'
+
+    def buzzvilBomVersion = '6.4.+'
+
+    api platform("com.buzzvil:buzzvil-bom:$buzzvilBomVersion")
+    implementation "com.buzzvil:buzzvil-sdk"
+
+    def billing_version = "7.0.0"
+    implementation "com.android.billingclient:billing:$billing_version"
+    implementation 'com.github.ybq:Android-SpinKit:1.4.0'
+
+//    implementation 'so.daro:daro-core:1.3.5'
+//    implementation 'so.daro:daro-m:1.3.0'
+    implementation('so.daro:daro-m:1.3.0') {
+        exclude group: "androidx.lifecycle"
+        exclude group: "androidx.startup"
+    }
+    implementation('so.daro:daro-core:1.3.5') {
+        exclude group: "androidx.lifecycle"
+        exclude group: "androidx.startup"
+    }
+
+    // Retrofit
+    def room_version = "2.8.4" // 최신 안정화 버전 확인 권장
+
+    implementation "androidx.room:room-runtime:$room_version"
+    annotationProcessor "androidx.room:room-compiler:$room_version"
+
+
+}
+apply plugin: 'com.google.gms.google-services'

@@ -1,0 +1,935 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:fitsSystemWindows="true"
+    android:background="#F2FAFD"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+
+    <include
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="11dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:gravity="center"
+                        android:text="친구를 초대하고"
+                        android:textColor="#191E24"
+                        android:textSize="22dp" />
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center">
+
+                        <FrameLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+
+                            <View
+                                android:layout_width="117dp"
+                                android:layout_height="9dp"
+                                android:layout_gravity="bottom"
+                                android:layout_marginBottom="3dp"
+                                android:background="#8de5db" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/lineseedsansskr_bold"
+                                android:text="새로운 펫을"
+                                android:textColor="#191E24"
+                                android:textSize="32dp" />
+
+                        </FrameLayout>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:text=" 받아요!"
+                            android:textColor="#191E24"
+                            android:textSize="32dp" />
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="284dp"
+                        android:layout_height="141dp"
+                        android:layout_marginTop="20dp"
+                        android:background="@drawable/img_invite_icon" />
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="30dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:gravity="center_vertical"
+                        android:minHeight="20dp"
+                        android:text="머니또 펫 1종 늘어날 때마다"
+                        android:textColor="#191E24"
+                        android:textSize="16dp" />
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:gravity="center_vertical">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:gravity="center_vertical"
+                            android:minHeight="24dp"
+                            android:text="보상이 매일 3배씩 늘어나요"
+                            android:textColor="#191E24"
+                            android:textSize="20dp" />
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_marginStart="1dp"
+                            android:layout_marginBottom="2dp"
+                            android:background="@drawable/img_invite_party" />
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="18dp"
+                        android:gravity="center">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:background="@drawable/img_invite_money" />
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="7dp"
+                            android:orientation="vertical">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/lineseedsansskr_bold"
+                                android:gravity="center_vertical"
+                                android:minHeight="25dp"
+                                android:text="매일 더 많은 지도 포인트 획득"
+                                android:textColor="#191E24"
+                                android:textSize="16dp" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/lineseedsansskr_regular"
+                                android:gravity="center_vertical"
+                                android:minHeight="14dp"
+                                android:text="하루에 획득 가능한 지도 포인트가 늘어나요."
+                                android:textColor="#86929E"
+                                android:textSize="14dp" />
+
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="18dp"
+                        android:gravity="center">
+
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:background="@drawable/img_invite_foot" />
+
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="7dp"
+                            android:orientation="vertical">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/lineseedsansskr_bold"
+                                android:gravity="center_vertical"
+                                android:minHeight="25dp"
+                                android:text="만보기 보상 더 받기"
+                                android:textColor="#191E24"
+                                android:textSize="16dp" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/lineseedsansskr_regular"
+                                android:gravity="center_vertical"
+                                android:minHeight="14dp"
+                                android:text="펫 걸음 수가 늘어나 만보기 보상을 더 받아요."
+                                android:textColor="#86929E"
+                                android:textSize="14dp" />
+
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="18dp"
+                        android:gravity="center">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:background="@drawable/img_invite_gift" />
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="7dp"
+                            android:orientation="vertical">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/lineseedsansskr_bold"
+                                android:gravity="center_vertical"
+                                android:minHeight="25dp"
+                                android:text="출석체크 보상 더 받기"
+                                android:textColor="#191E24"
+                                android:textSize="16dp" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/lineseedsansskr_regular"
+                                android:gravity="center_vertical"
+                                android:minHeight="14dp"
+                                android:text="보유한 펫만큼 출석체크 보상을 더 받아요."
+                                android:textColor="#86929E"
+                                android:textSize="14dp" />
+
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:background="@drawable/bg_dlg_bottom_r20"
+                    android:orientation="vertical">
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="24dp"
+                        android:layout_marginEnd="16dp"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:gravity="center_vertical"
+                        android:minHeight="24dp"
+                        android:text="내 초대 코드"
+                        android:textColor="#333D4B"
+                        android:textSize="22dp" />
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="@drawable/bg_f3f4f6_r10"
+                        android:gravity="center_vertical"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp">
+
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtInviteCode"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:textColor="#333D4B"
+                            android:textSize="20dp"
+                            tools:text="FA8AED" />
+
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtInviteCodeCopy"
+                            android:layout_width="wrap_content"
+                            android:layout_height="21dp"
+                            android:background="@drawable/bg_414244_r10_5"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:gravity="center"
+                            android:minWidth="37dp"
+                            android:paddingStart="6dp"
+                            android:paddingTop="2dp"
+                            android:paddingEnd="6dp"
+                            android:text="복사"
+                            android:textColor="#ffffff"
+                            android:textSize="14dp" />
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="32dp"
+                        android:layout_marginEnd="16dp"
+                        android:gravity="center_vertical">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:gravity="center_vertical"
+                            android:minHeight="24dp"
+                            android:text="친구 초대 현황"
+                            android:textColor="#333D4B"
+                            android:textSize="22dp" />
+
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtAttendMissionInfo1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="22dp"
+                            android:layout_marginStart="8dp"
+                            android:background="@drawable/bg_2accc8_r25"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:gravity="center"
+                            android:minWidth="116dp"
+                            android:paddingTop="2dp"
+                            android:text="초대 보상 받기 >"
+                            android:textColor="#ffffff"
+                            android:textSize="16dp" />
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:id="@+id/llInviteBreakdownGo"
+                        android:layout_width="match_parent"
+                        android:layout_height="95dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="15dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="@drawable/bg_invite_stat"
+                        android:gravity="center"
+                        android:paddingStart="32dp"
+                        android:paddingEnd="32dp">
+
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/lineseedsansskr_regular"
+                                android:gravity="center"
+                                android:minHeight="17dp"
+                                android:text="초대한 친구"
+                                android:textColor="#333D4B"
+                                android:textSize="17dp" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/txtInviteTotalCount"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="12dp"
+                                android:fontFamily="@font/lineseedsansskr_bold"
+                                android:gravity="center"
+                                android:minHeight="24dp"
+                                android:textColor="#333D4B"
+                                android:textSize="24dp"
+                                tools:text="8" />
+
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/lineseedsansskr_regular"
+                                android:gravity="center"
+                                android:minHeight="17dp"
+                                android:text="초대로 받은 펫"
+                                android:textColor="#333D4B"
+                                android:textSize="17dp" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/txtInviteRewordCount"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="12dp"
+                                android:fontFamily="@font/lineseedsansskr_bold"
+                                android:gravity="center"
+                                android:minHeight="24dp"
+                                android:textColor="#333D4B"
+                                android:textSize="24dp"
+                                tools:text="8" />
+
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="7dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:gravity="center"
+                        android:lineSpacingExtra="5dp"
+                        android:minHeight="50dp"
+                        android:text="*초대받은 친구가 머니또 회원가입 후\n24시간 내에 초대코드를 입력하면 보상 받을 수 있어요"
+                        android:textColor="#8A94A0"
+                        android:textSize="13dp" />
+
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="14dp"
+                        android:layout_marginTop="22dp"
+                        android:background="#F3F4F6" />
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="25dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:lineSpacingExtra="5dp"
+                            android:text="친구와 함께\n머니또 플레이!"
+                            android:textColor="#333D4B"
+                            android:textSize="18dp" />
+
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:id="@+id/llKakaoShare"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:background="@drawable/img_invite_kakao">
+
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="24dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="#E5EAED" />함
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginEnd="12dp"
+                        android:background="@drawable/bg_ffffff_r12"
+                        android:elevation="1dp"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <FrameLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="20dp">
+
+
+                            <View
+                                android:layout_width="37dp"
+                                android:layout_height="4dp"
+                                android:layout_gravity="bottom"
+                                android:layout_marginBottom="2dp"
+                                android:background="#8de5db" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:fontFamily="@font/pretendard_bold"
+                                android:text="하나!"
+                                android:textColor="#222222"
+                                android:textSize="18dp" />
+
+                        </FrameLayout>
+
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/imgInviteStep1Default"
+                            android:layout_width="180dp"
+                            android:layout_height="126dp"
+                            android:layout_marginTop="17dp"
+                            android:background="@drawable/img_event_01"
+                            android:visibility="gone" />
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/imgInviteStep1Select"
+                            android:layout_width="180dp"
+                            android:layout_height="180dp"
+                            android:layout_marginTop="10dp"
+                            android:visibility="gone" />
+
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtInviteStep1Message"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="17dp"
+                            android:fontFamily="@font/pretendard_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="3dp"
+                            android:text="새로 받고 싶은 펫을 선택해 주세요."
+                            android:textColor="#222222"
+                            android:textSize="15dp" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtPetSelectGo"
+                            android:layout_width="134dp"
+                            android:layout_height="40dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginBottom="30dp"
+                            android:background="@drawable/btn_common_round"
+                            android:fontFamily="@font/pretendard_bold"
+                            android:gravity="center"
+                            android:text="펫 고르러 가기"
+                            android:textColor="#2accc8"
+                            android:textSize="13dp" />
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginTop="12dp"
+                        android:layout_marginEnd="12dp"
+                        android:background="@drawable/bg_ffffff_r12"
+                        android:elevation="1dp"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:visibility="gone">
+
+                        <FrameLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="20dp">
+
+
+                            <View
+                                android:layout_width="22dp"
+                                android:layout_height="4dp"
+                                android:layout_gravity="bottom"
+                                android:layout_marginBottom="2dp"
+                                android:background="#8de5db" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/pretendard_bold"
+                                android:text="둘!"
+                                android:textColor="#222222"
+                                android:textSize="18dp" />
+
+                        </FrameLayout>
+
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="180dp"
+                            android:layout_height="126dp"
+                            android:layout_marginTop="17dp"
+                            android:background="@drawable/img_event_02" />
+
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="17dp"
+                            android:fontFamily="@font/pretendard_regular"
+                            android:gravity="center"
+                            android:lineSpacingExtra="3dp"
+                            android:text="친구에게 초대 링크를 보내주세요."
+                            android:textColor="#222222"
+                            android:textSize="15dp" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="5dp"
+                            android:layout_marginBottom="30dp"
+                            android:fontFamily="@font/pretendard_regular"
+                            android:gravity="center"
+                            android:text="친구가 초대 링크로 가입하면 펫이 자동 지급돼요!"
+                            android:textColor="#999999"
+                            android:textSize="13dp" />
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:visibility="gone" />
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginStart="12dp"
+                        android:layout_marginEnd="12dp"
+                        android:background="@drawable/btn_kakao"
+                        android:gravity="center"
+                        android:visibility="gone">
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:layout_width="26dp"
+                                android:layout_height="26dp"
+                                android:background="@drawable/btn_login_kakao" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="17dp"
+                                android:fontFamily="@font/pretendard_bold"
+                                android:text="카카오톡으로 초대하기"
+                                android:textColor="#222222"
+                                android:textSize="15dp" />
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="25dp"
+                        android:layout_marginEnd="16dp"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:text="유의사항"
+                        android:textColor="#333D4B"
+                        android:textSize="15dp" />
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginEnd="16dp">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="3dp"
+                            android:layout_height="3dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_bbbbbb_oval" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="7dp"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:lineSpacingExtra="5sp"
+                            android:text="초대받은 친구가 머니또 회원가입 후, 24시간 내에 초대코드를 입력한 경우에 초대 보상 지급 대상이 됩니다."
+                            android:textColor="#333D4B"
+                            android:textSize="13dp" />
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="16dp">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="3dp"
+                            android:layout_height="3dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_bbbbbb_oval" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="7dp"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:lineSpacingExtra="5sp"
+                            android:text="링크 공유 또는 초대코드 공유만으로는 혜택이 지급되지 않습니다."
+                            android:textColor="#333D4B"
+                            android:textSize="13dp" />
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="16dp">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="3dp"
+                            android:layout_height="3dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_bbbbbb_oval" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="7dp"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:lineSpacingExtra="5sp"
+                            android:text="초대받은 친구가 머니또 회원가입 이력이 없는 경우에만 적립 대상이 됩니다."
+                            android:textColor="#333D4B"
+                            android:textSize="13dp" />
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="16dp">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="3dp"
+                            android:layout_height="3dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_bbbbbb_oval" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="7dp"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:lineSpacingExtra="5sp"
+                            android:text="초대코드는 1계정 1회만 등록할 수 있으며, 변경할 수 없습니다."
+                            android:textColor="#333D4B"
+                            android:textSize="13dp" />
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="16dp">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="3dp"
+                            android:layout_height="3dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_bbbbbb_oval" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="7dp"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:lineSpacingExtra="5sp"
+                            android:text="부적절한 방법으로 이벤트 참여 시 보상 지급이 취소됩니다."
+                            android:textColor="#333D4B"
+                            android:textSize="13dp" />
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="16dp">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="3dp"
+                            android:layout_height="3dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_bbbbbb_oval" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="7dp"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:lineSpacingExtra="5sp"
+                            android:text="해당 이벤트는 별도의 예고 없이 변경 및 종료될 수 있습니다."
+                            android:textColor="#333D4B"
+                            android:textSize="13dp" />
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginBottom="117dp">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="3dp"
+                            android:layout_height="3dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_bbbbbb_oval" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="7dp"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:lineSpacingExtra="5sp"
+                            android:text="기타 문제 발생 시 1:1 문의로 문의주시기 바랍니다."
+                            android:textColor="#333D4B"
+                            android:textSize="13dp" />
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+        </androidx.core.widget.NestedScrollView>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:background="@drawable/bg_bottom_new"
+            android:layout_gravity="bottom"
+            android:layout_height="100dp">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/llInviteCopyLink"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginBottom="10dp"
+                android:layout_marginEnd="16dp"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textSize="16dp"
+                android:background="@drawable/btn_common_new_r15"
+                android:textColor="@color/txt_b_ffffff_e_919191"
+                android:gravity="center"
+                android:text="내 초대 코드 공유하기"/>
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+    </FrameLayout>
+
+
+
+
+
+
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

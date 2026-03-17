@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="12dp"
+        app:cardElevation="0dp"
+        app:cardCornerRadius="20dp"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:visibility="gone"
+                android:id="@+id/llAdViewUserFootPointPopup"
+                android:layout_marginTop="20dp"
+                android:layout_width="320dp"
+                android:layout_height="50dp"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textSize="15dp"
+                android:layout_marginTop="20dp"
+                android:textColor="#2CAFAC"
+                android:gravity="center"
+                android:text="포인트 위치에 도착했어요!"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtPointObtainMessage"
+                android:layout_marginTop="4dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textSize="20dp"
+                android:textColor="#222222"
+                android:gravity="center"
+                tools:text="30P 받으세요"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtPointObtain"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="20dp"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:background="@drawable/btn_common_r15"
+                android:textSize="16dp"
+                android:textColor="#ffffff"
+                android:gravity="center"
+                tools:text="30P 받기"/>
+
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

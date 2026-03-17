@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+    <include
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_height="2dp">
+        <View
+            android:id="@+id/viewIndicator"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:background="#2accc8"/>
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="40dp"
+        android:orientation="vertical"
+        android:layout_marginEnd="12dp"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_semibold"
+            android:textSize="26dp"
+            android:textColor="#222222"
+            android:lineSpacingExtra="6dp"
+            android:text="문자로 전송된\n인증번호 6자리를 입력해주세요."/>
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_marginTop="15dp"
+            android:gravity="center_vertical"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtMobileConfirmMessage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pretendard_semibold"
+                android:textSize="13dp"
+                android:textColor="#222222"
+                tools:text="010-5555-8888로 인증번호를 보냈어요."/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtChangeMobileNumber"
+                android:layout_width="69dp"
+                android:layout_marginStart="9dp"
+                android:layout_height="20dp"
+                android:background="@drawable/bg_f1f1f1_r3"
+                android:fontFamily="@font/pretendard_semibold"
+                android:textSize="10dp"
+                android:textColor="#666666"
+                android:gravity="center"
+                android:text="전화번호 수정"/>
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="match_parent"
+            android:layout_marginTop="38dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_regular"
+            android:textSize="13dp"
+            android:textColor="#666666"
+            android:text="인증번호"/>
+
+        <com.univer.catchit.view.custom.CustomEditView
+            android:id="@+id/viewAuthNumber"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            app:isNumber="true"
+            app:maxLength="6"
+            app:hintTitle="6자리 숫자"
+            android:layout_marginTop="4dp">
+        </com.univer.catchit.view.custom.CustomEditView>
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtMobileAuthWarningTitle"
+            android:visibility="gone"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_regular"
+            android:textSize="13dp"
+            android:textColor="#ff0000"
+            android:lineSpacingExtra="4dp"
+            tools:text="인증번호 입력시간이 만료됐어요.\n인증번호 재전송 버튼을 눌러 새로 받은 인증번호를 다시 입력하세요."/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtReMobieRequest"
+            android:layout_width="77dp"
+            android:layout_height="24dp"
+            android:background="@drawable/bg_f1f1f1_r3"
+            android:fontFamily="@font/pretendard_semibold"
+            android:textSize="10dp"
+            android:textColor="#666666"
+            android:layout_marginTop="15dp"
+            android:gravity="center"
+            android:text="인증번호 재전송"/>
+
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/txtConfirm"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:fontFamily="@font/pretendard_bold"
+        android:textSize="15dp"
+        android:textColor="#ffffff"
+        android:background="@drawable/btn_bottom_common"
+        android:gravity="center"
+        android:text="확인"/>
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

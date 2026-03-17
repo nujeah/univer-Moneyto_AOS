@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+    <include
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_marginTop="30dp"
+                android:layout_height="wrap_content"
+                android:textSize="24dp"
+                android:textColor="#333D4B"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:text="초대 코드를 입력해 주세요"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_marginTop="30dp"
+                android:layout_height="wrap_content"
+                android:textSize="14dp"
+                android:textColor="#333D4B"
+                android:fontFamily="@font/lineseedsansskr_regular"
+                android:text="코드 입력"
+                />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_marginTop="6dp"
+                android:layout_height="50dp">
+
+                <com.univer.catchit.view.custom.CustomLineEditView
+                    android:id="@+id/viewInviteCode"
+                    app:isBgline="true"
+                    app:hintTitle="친구의 초대 코드를 입력해 주세요"
+                    app:rightTitle="6자리"
+                    app:maxLength="6"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"/>
+
+                <View
+                    android:id="@+id/viewInviteCodeTop"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"/>
+
+            </FrameLayout>
+
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_marginTop="22dp"
+                android:layout_width="match_parent"
+                android:gravity="center_vertical"
+                android:layout_height="wrap_content">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="3dp"
+                    android:layout_height="3dp"
+                    android:background="@drawable/bg_bbbbbb_oval"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_marginStart="7dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/lineseedsansskr_regular"
+                    android:textSize="13dp"
+                    android:textColor="#333D4B"
+                    android:lineSpacingExtra="5sp"
+                    android:text="회원가입 후 24시간 이내에 코드를 입력한 경우에 적용됩니다."/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:gravity="center_vertical"
+                android:layout_height="wrap_content">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="3dp"
+                    android:layout_height="3dp"
+                    android:background="@drawable/bg_bbbbbb_oval"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_marginStart="7dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/lineseedsansskr_regular"
+                    android:textSize="13dp"
+                    android:textColor="#333D4B"
+                    android:lineSpacingExtra="5sp"
+                    android:text="계정 당 한 번만 등록할 수 있습니다."/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:gravity="center_vertical"
+                android:layout_height="wrap_content">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="3dp"
+                    android:layout_height="3dp"
+                    android:background="@drawable/bg_bbbbbb_oval"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_marginStart="7dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/lineseedsansskr_regular"
+                    android:textSize="13dp"
+                    android:textColor="#333D4B"
+                    android:lineSpacingExtra="5sp"
+                    android:text="머니또 회원가입 이력이 없는 경우에만 적립 대상이 됩니다."/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:gravity="center_vertical"
+                android:layout_height="wrap_content">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="3dp"
+                    android:layout_height="3dp"
+                    android:background="@drawable/bg_bbbbbb_oval"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_marginStart="7dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/lineseedsansskr_regular"
+                    android:textSize="13dp"
+                    android:textColor="#333D4B"
+                    android:lineSpacingExtra="5sp"
+                    android:text="부적절한 방법으로 이벤트 참여 시 보상 지급이 취소됩니다."/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.core.widget.NestedScrollView>
+    
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/imgBottom"
+        android:visibility="gone"
+        android:layout_width="250dp"
+        android:layout_marginBottom="62dp"
+        android:layout_height="159dp"
+        android:background="@drawable/img_invite_input_icon"/>
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/txtConfirm"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:fontFamily="@font/lineseedsansskr_bold"
+        android:textSize="15dp"
+        android:textColor="#ffffff"
+        android:background="@drawable/btn_bottom_common"
+        android:gravity="center"
+        android:text="확인"/>
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llContent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        app:cardCornerRadius="25dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="33dp"
+                android:fontFamily="@font/lineseedsansskr_regular"
+                android:gravity="center"
+                android:text="머니또가 포인트를 불러오는 중..."
+                android:textColor="#6C7682"
+                android:textSize="14dp" />
+
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="252dp"
+                android:layout_height="189dp"
+                android:layout_marginTop="17dp"
+                android:background="@drawable/img_download_map" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:gravity="center"
+                android:lineSpacingExtra="5dp"
+                android:text="지도에 더 많은\n포인트를 심고 있어요"
+                android:textColor="#333D4B"
+                android:textSize="26dp" />
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_marginStart="25dp"
+                android:layout_marginEnd="25dp"
+                android:layout_marginTop="26dp"
+                android:gravity="center"
+                android:layout_height="wrap_content">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="17dp"
+                    android:layout_height="17dp"
+                    android:background="@drawable/img_reward_check3" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_marginStart="7dp"
+                    android:minWidth="258dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="26dp"
+                    android:gravity="center_vertical"
+                    android:fontFamily="@font/lineseedsansskr_regular"
+                    android:text="앞으로 포인트를 불러오는 속도가 빨라져요."
+                    android:textColor="#50575F"
+                    android:textSize="15dp" />
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_marginStart="25dp"
+                android:layout_marginBottom="30dp"
+                android:layout_marginEnd="25dp"
+                android:layout_marginTop="1dp"
+                android:gravity="center"
+                android:layout_height="wrap_content">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="17dp"
+                    android:layout_height="17dp"
+                    android:background="@drawable/img_reward_check3" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_marginStart="7dp"
+                    android:minWidth="258dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="26dp"
+                    android:gravity="center_vertical"
+                    android:fontFamily="@font/lineseedsansskr_regular"
+                    android:text="업데이트는 10초 정도 걸려요. (최초 1회만)"
+                    android:textColor="#50575F"
+                    android:textSize="15dp" />
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

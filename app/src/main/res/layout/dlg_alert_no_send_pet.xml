@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+
+
+    <androidx.cardview.widget.CardView
+        android:clickable="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:layout_width="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:cardCornerRadius="12dp"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_height="wrap_content">
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtTodayMaxPoint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textSize="18dp"
+                android:lineSpacingExtra="7dp"
+                android:layout_marginTop="30dp"
+                android:textColor="#222222"
+                android:gravity="center"
+                tools:text="지도에 있는 포인트는\n하루에 100P까지 받을 수 있어요."/>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_marginTop="30dp"
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="66dp"
+                    android:background="@drawable/ico_silver"
+                    android:layout_height="66dp"/>
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="66dp"
+                    android:layout_marginStart="4dp"
+                    android:background="@drawable/ico_gold"
+                    android:layout_height="66dp"/>
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="66dp"
+                    android:layout_marginStart="4dp"
+                    android:background="@drawable/ico_bronze"
+                    android:layout_height="66dp"/>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_marginTop="24dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:background="@drawable/bg_f8f8f8_r12"
+                android:layout_height="120dp">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_marginTop="28dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/lineseedsansskr_bold"
+                    android:textSize="14dp"
+                    android:textColor="#2cafac"
+                    android:gravity="center"
+                    android:text="지도에서 오늘 더 획득 가능한 포인트"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtTodayRemainPoint"
+                    android:layout_marginBottom="28dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/lineseedsansskr_bold"
+                    android:textSize="28dp"
+                    android:textColor="#222222"
+                    android:gravity="center"
+                    tools:text="3P"/>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:id="@+id/llMenuBenefitGo"
+                android:layout_width="match_parent"
+                android:gravity="center"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="20dp"
+                android:layout_height="wrap_content">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_regular"
+                    android:textSize="12dp"
+                    android:textColor="#666666"
+                    android:gravity="center"
+                    android:text="포인트 더 받고 싶다면? 하루 최대 지도 포인트 늘리기"/>
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="15dp"
+                    android:layout_height="15dp"
+                    android:layout_marginStart="2dp"
+                    android:background="@drawable/btn_arrow_03"/>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#dedede"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtDlgClose"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:fontFamily="@font/pretendard_bold"
+                android:textSize="15dp"
+                android:textColor="#222222"
+                android:gravity="center"
+                android:text="확인"/>
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+    </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/llPointCondition"
+        android:layout_width="match_parent"
+        android:gravity="center"
+        android:layout_marginBottom="9dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_height="50dp">
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtMissionState"
+            android:visibility="gone"
+            android:layout_width="59dp"
+            android:layout_height="22dp"
+            android:layout_marginStart="13dp"
+            android:textSize="14dp"
+            android:textColor="#ffffff"
+            android:gravity="center"
+            android:background="@drawable/bg_ff9270_r15"/>
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/llLegendPet"
+            android:visibility="gone"
+            android:layout_width="47dp"
+            android:layout_height="47dp"
+            android:gravity="center"
+            android:background="@drawable/ic_pet_effect">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="23dp"
+                android:layout_height="30dp"
+                android:background="@drawable/ic_moneyto"/>
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/imgBasicPet"
+            android:visibility="gone"
+            android:layout_width="23dp"
+            android:layout_height="30dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="13dp"
+            android:background="@drawable/ic_moneyto"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtPointConditionTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/lineseedsansskr_bold"
+            android:layout_weight="1"
+            android:textSize="15dp"
+            tools:text="펫 1종 보유"/>
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/imgArrow"
+            android:layout_width="21dp"
+            android:layout_height="21dp"
+            android:background="@drawable/ic_legend_arrow"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtAddAblePoint"
+            android:layout_width="50dp"
+            android:layout_marginEnd="15dp"
+            android:gravity="center|end"
+            android:layout_height="wrap_content"
+            android:textSize="15dp"
+            tools:text="+20P"
+            android:fontFamily="@font/lineseedsansskr_bold"/>
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+</androidx.appcompat.widget.LinearLayoutCompat>

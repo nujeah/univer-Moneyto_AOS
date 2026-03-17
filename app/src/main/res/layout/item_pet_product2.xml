@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@android:color/transparent"
+    android:layout_width="match_parent"
+    android:gravity="center_vertical"
+    android:layout_height="wrap_content">
+
+
+
+   <androidx.appcompat.widget.LinearLayoutCompat
+       android:layout_width="match_parent"
+       android:id="@+id/llContent"
+       android:background="@drawable/btn_common_line3"
+       android:orientation="vertical"
+       android:gravity="center"
+       android:layout_height="wrap_content">
+
+       <androidx.cardview.widget.CardView
+           android:id="@+id/llCard"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           app:cardCornerRadius="12dp"
+           android:layout_margin="2dp"
+           app:cardElevation="0dp"
+           >
+
+           <androidx.appcompat.widget.LinearLayoutCompat
+               android:layout_width="match_parent"
+
+               android:orientation="vertical"
+               android:layout_height="wrap_content">
+
+               <androidx.constraintlayout.widget.ConstraintLayout
+                   android:layout_marginTop="20dp"
+                   android:layout_width="match_parent"
+                   android:layout_height="wrap_content">
+
+                   <androidx.appcompat.widget.AppCompatImageView
+                       android:id="@+id/imgPet"
+                       android:layout_width="0dp"
+                       android:layout_height="0dp"
+                       app:layout_constraintStart_toStartOf="parent"
+                       app:layout_constraintEnd_toEndOf="parent"
+                       app:layout_constraintTop_toTopOf="parent"
+                       app:layout_constraintDimensionRatio="1:1"/>
+
+
+               </androidx.constraintlayout.widget.ConstraintLayout>
+
+               <androidx.appcompat.widget.AppCompatTextView
+                   android:id="@+id/txtPetName"
+                   android:layout_width="match_parent"
+                   android:gravity="center"
+                   android:layout_marginTop="10dp"
+                   android:layout_marginBottom="20dp"
+                   android:layout_height="wrap_content"
+                   android:fontFamily="@font/pretendard_bold"
+                   android:textSize="13dp"
+                   android:textColor="#222222"/>
+
+
+           </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <View
+                android:id="@+id/viewBg"
+                android:background="#88ffffff"
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+            </View>
+
+       </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+   </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

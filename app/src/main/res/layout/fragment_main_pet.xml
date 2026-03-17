@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:fitsSystemWindows="true"
+    android:background="#ffffff"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp">
+
+        <include
+            android:id="@+id/viewTitle"
+            layout="@layout/view_common_title"
+            android:layout_width="match_parent"
+            android:layout_height="58dp" />
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/llDogam"
+            android:layout_width="58dp"
+            android:layout_gravity="end"
+            android:gravity="center"
+            android:layout_marginEnd="15dp"
+            android:layout_height="match_parent"
+            >
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="16dp"
+                android:layout_height="14dp"
+                android:background="@drawable/img_dogam_icon"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_height="wrap_content"
+                android:text="도감"
+                android:textSize="15dp"
+                android:textColor="#222222"
+                android:fontFamily="@font/lineseedsansskr_bold"/>
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+    </FrameLayout>
+
+
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:layout_width="match_parent"
+            android:id="@+id/swipeRefreshLayout"
+            android:layout_height="match_parent">
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+
+
+                    <com.univer.catchit.view.custom.CustomRecyclerView
+                        android:id="@+id/listPet"
+                        android:layout_width="match_parent"
+                        android:paddingStart="80dp"
+                        android:paddingEnd="80dp"
+                        android:clipToPadding="false"
+                        android:orientation="horizontal"
+                        android:layout_height="wrap_content">
+
+                    </com.univer.catchit.view.custom.CustomRecyclerView>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtPetName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/pretendard_bold"
+                        android:textSize="24dp"
+                        android:textColor="#333D4B"
+                        android:gravity="center"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtHavePetSkinName"
+                        android:layout_marginTop="4dp"
+                        android:visibility="gone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textSize="12dp"
+                        android:textColor="#2cafac"
+                        android:gravity="center"
+                        tools:text="{스킨명} 스킨을 가지고 있어요."/>
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtPetRemainFootValue"
+                        android:layout_marginTop="13dp"
+                        android:visibility="gone"
+                        android:layout_marginBottom="18dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_width="match_parent"
+                        android:gravity="center"
+                        android:layout_height="57dp"
+                        android:textSize="17dp"
+                        android:textColor="#333D4B"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:background="@drawable/bg_pet_small"/>
+
+
+                    <FrameLayout
+                        android:id="@+id/llBottomContent"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                    </FrameLayout>
+
+
+
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            </androidx.core.widget.NestedScrollView>
+
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/llPayment"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:background="@drawable/bg_bottom_new"
+            android:layout_gravity="bottom"
+            android:layout_height="100dp">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtPaymentGo"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginBottom="10dp"
+                android:layout_marginEnd="16dp"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textSize="16dp"
+                android:background="@drawable/btn_common_new_r15"
+                android:textColor="@color/txt_b_ffffff_e_919191"
+                android:gravity="center"
+                android:text="구매하러 가기"/>
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+    </FrameLayout>
+
+
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

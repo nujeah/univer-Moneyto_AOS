@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:gravity="center_vertical"
+    android:layout_height="wrap_content">
+
+
+
+   <androidx.appcompat.widget.LinearLayoutCompat
+       android:layout_width="match_parent"
+       android:orientation="vertical"
+       android:gravity="center"
+       android:layout_height="wrap_content">
+
+
+       <androidx.cardview.widget.CardView
+           android:layout_margin="1dp"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           app:cardCornerRadius="12dp"
+           app:cardElevation="3dp"
+           >
+           <androidx.constraintlayout.widget.ConstraintLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content">
+
+               <androidx.appcompat.widget.AppCompatImageView
+                   android:id="@+id/imgPet"
+                   android:layout_width="0dp"
+                   android:layout_height="0dp"
+                   app:layout_constraintStart_toStartOf="parent"
+                   app:layout_constraintEnd_toEndOf="parent"
+                   app:layout_constraintTop_toTopOf="parent"
+                   app:layout_constraintDimensionRatio="1:1"/>
+
+
+           </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+       </androidx.cardview.widget.CardView>
+
+       <androidx.appcompat.widget.AppCompatTextView
+           android:id="@+id/txtPetName"
+           android:layout_width="match_parent"
+           android:layout_marginTop="12dp"
+           android:layout_height="wrap_content"
+           android:fontFamily="@font/pretendard_regular"
+           android:textSize="13dp"
+           android:textColor="#999999"/>
+
+       <androidx.appcompat.widget.AppCompatTextView
+           android:id="@+id/txtPetImageName"
+           android:layout_width="match_parent"
+           android:layout_marginTop="4dp"
+           android:layout_height="wrap_content"
+           android:fontFamily="@font/pretendard_regular"
+           android:textSize="15dp"
+           android:textColor="#222222"/>
+
+       <androidx.appcompat.widget.LinearLayoutCompat
+           android:visibility="gone"
+           android:id="@+id/llNoPayment"
+           android:layout_marginTop="4dp"
+           android:layout_width="match_parent"
+           android:gravity="center_vertical"
+           android:layout_height="wrap_content">
+
+           <androidx.appcompat.widget.AppCompatImageView
+               android:layout_width="22dp"
+               android:layout_height="22dp"
+               android:background="@drawable/img_point_04"/>
+
+           <androidx.appcompat.widget.AppCompatTextView
+               android:id="@+id/txtPoint"
+               android:layout_width="wrap_content"
+               android:layout_marginStart="4dp"
+               android:layout_height="wrap_content"
+               android:fontFamily="@font/pretendard_bold"
+               android:textSize="14dp"
+               android:textColor="#222222"/>
+
+           <androidx.appcompat.widget.LinearLayoutCompat
+               android:id="@+id/llPrice"
+               android:visibility="gone"
+               android:gravity="center"
+               android:layout_marginStart="4dp"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content">
+
+               <androidx.appcompat.widget.AppCompatImageView
+                   android:layout_width="22dp"
+                   android:layout_height="22dp"
+                   android:background="@drawable/img_won"/>
+
+               <androidx.appcompat.widget.AppCompatTextView
+                   android:id="@+id/txtPrice"
+                   android:layout_width="match_parent"
+                   android:layout_marginStart="4dp"
+                   android:layout_height="wrap_content"
+                   android:fontFamily="@font/pretendard_bold"
+                   android:textSize="14dp"
+                   android:textColor="#222222"/>
+
+           </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+       </androidx.appcompat.widget.LinearLayoutCompat>
+
+       <androidx.appcompat.widget.AppCompatTextView
+           android:visibility="gone"
+           android:id="@+id/txtEtcComment"
+           android:layout_width="match_parent"
+           android:layout_marginTop="4dp"
+           android:layout_height="wrap_content"
+           android:fontFamily="@font/lineseedsansskr_bold"
+           android:textSize="15dp"
+           android:textColor="#2cafac"
+           tools:text="친구 초대로만 획득 가능"/>
+
+       <androidx.appcompat.widget.LinearLayoutCompat
+           android:visibility="gone"
+           android:id="@+id/llAlreadyPayment"
+           android:layout_width="match_parent"
+           android:gravity="center_vertical"
+           android:layout_marginTop="4dp"
+           android:layout_height="wrap_content">
+
+           <androidx.appcompat.widget.AppCompatImageView
+               android:layout_width="26dp"
+               android:layout_height="26dp"
+               android:background="@drawable/img_check"/>
+
+           <androidx.appcompat.widget.AppCompatTextView
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:fontFamily="@font/pretendard_bold"
+               android:textSize="15dp"
+               android:textColor="#2cafac"
+               android:text="획득완료"/>
+
+
+       </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+   </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

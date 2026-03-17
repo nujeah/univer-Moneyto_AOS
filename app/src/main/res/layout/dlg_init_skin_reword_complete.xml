@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llContent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/bg_ffffff_r12"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingStart="12dp"
+        android:paddingTop="21dp"
+        android:paddingEnd="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="167dp"
+            android:layout_gravity="end"
+            android:layout_marginEnd="15dp"
+            android:layout_height="74dp"
+            android:background="@drawable/img_skin_reword_noti"/>
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/imgPatPet"
+            android:layout_marginTop="-10dp"
+            android:layout_width="171dp"
+            android:layout_height="171dp" />
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtPatPetTitle"
+            android:layout_width="match_parent"
+            android:layout_marginTop="3dp"
+            android:layout_height="wrap_content"
+            android:textSize="20dp"
+            android:gravity="center"
+            android:textColor="#333D4B"
+            android:fontFamily="@font/lineseedsansskr_bold"/>
+
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtConfirm"
+            android:layout_marginTop="26dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_2accc8_r14"
+            android:fontFamily="@font/lineseedsansskr_bold"
+            android:gravity="center"
+            tools:text="친구 초대하고 캥구 받기"
+            android:textColor="#ffffff"
+            android:textSize="15dp" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtClose"
+            android:layout_width="match_parent"
+            android:text="닫기"
+            android:layout_height="53dp"
+            android:fontFamily="@font/lineseedsansskr_bold"
+            android:textSize="15dp"
+            android:textColor="#999999"
+            android:gravity="center"/>
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

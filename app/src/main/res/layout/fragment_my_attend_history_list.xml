@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/listAttendReword"
+        android:layout_width="match_parent"
+        android:layout_marginTop="14dp"
+        tools:listitem="@layout/item_my_product"
+        tools:itemCount="3"
+        android:layout_height="match_parent">
+    </androidx.recyclerview.widget.RecyclerView>
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/llEmpty"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:background="@drawable/img_shopping"
+            android:layout_width="140dp"
+            android:layout_height="100dp"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtEmpty"
+            android:layout_width="match_parent"
+            android:layout_marginTop="30dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/lineseedsansskr_bold"
+            android:textSize="18dp"
+            android:textColor="#222222"
+            android:lineSpacingExtra="5dp"
+            android:gravity="center"/>
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

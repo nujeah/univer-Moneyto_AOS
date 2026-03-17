@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/llContent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+
+
+    <androidx.cardview.widget.CardView
+        android:clickable="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:layout_width="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_marginTop="48dp"
+                android:layout_width="69dp"
+                android:layout_height="66dp"
+                android:background="@drawable/img_network_fail"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18dp"
+                android:layout_marginTop="15dp"
+                android:gravity="center"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textColor="#222222"
+                android:text="인터넷 연결이 끊겼어요"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15dp"
+                android:layout_marginTop="9dp"
+                android:gravity="center"
+                android:fontFamily="@font/lineseedsansskr_regular"
+                android:textColor="#222222"
+                android:text="와이파이나 모바일 데이터 연결을 확인하고\n다시 시도해주세요."/>
+
+
+            <View
+                android:layout_marginTop="35dp"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#DEDEDE"/>
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtClose"
+                android:layout_width="match_parent"
+                android:text="확인"
+                android:layout_height="50dp"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textSize="15dp"
+                android:textColor="#222222"
+                android:gravity="center"/>
+
+
+
+
+
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

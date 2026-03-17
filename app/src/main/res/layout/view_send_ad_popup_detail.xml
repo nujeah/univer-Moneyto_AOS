@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/viewAdSummary"
+        android:layout_width="match_parent"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="12dp"
+        app:cardCornerRadius="12dp"
+        android:orientation="vertical"
+        android:layout_height="match_parent">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_height="match_parent">
+
+            <View
+                android:layout_width="40dp"
+                android:layout_marginTop="8dp"
+                android:layout_height="5dp"
+                android:background="@drawable/bg_dedede_r999"/>
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+                
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="25dp"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_marginStart="20dp"
+                        android:layout_marginEnd="20dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:layout_height="wrap_content">
+
+                            <androidx.appcompat.widget.LinearLayoutCompat
+                                android:layout_width="match_parent"
+                                android:gravity="center_vertical"
+                                android:layout_height="wrap_content">
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:id="@+id/txtShopName"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/pretendard_bold"
+                                    android:textSize="20dp"
+                                    android:textColor="#222222"
+                                    tools:text="노티드 회기점"/>
+
+
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:id="@+id/txtShopInfo"
+                                    android:layout_marginStart="8dp"
+                                    android:layout_width="62dp"
+                                    android:background="@drawable/bg_f8f8f8_r999"
+                                    android:layout_height="24dp"
+                                    android:fontFamily="@font/pretendard_medium"
+                                    android:textSize="12dp"
+                                    android:textColor="#666666"
+                                    android:gravity="center"
+                                    android:text="가게정보"/>
+
+
+                            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/txtShopBusiness"
+                                android:layout_width="match_parent"
+                                android:layout_marginTop="6dp"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/pretendard_regular"
+                                android:textSize="13dp"
+                                android:textColor="#222222"
+                                tools:text="음식점"/>
+
+                            <androidx.appcompat.widget.LinearLayoutCompat
+                                android:layout_width="match_parent"
+                                android:layout_marginTop="10dp"
+                                android:gravity="center_vertical"
+                                android:layout_height="wrap_content">
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:id="@+id/txtTodayTimeState"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/pretendard_regular"
+                                    android:textSize="13dp"
+                                    android:textColor="#999999"
+                                    tools:text="영업 중"/>
+
+                                <View
+                                    android:layout_marginStart="5dp"
+                                    android:layout_width="3dp"
+                                    android:layout_height="3dp"
+                                    android:background="@drawable/bg_bbbbbb_oval">
+                                </View>
+
+                                <androidx.appcompat.widget.LinearLayoutCompat
+                                    android:id="@+id/llStoreTimeSummaryInfo"
+                                    android:layout_width="wrap_content"
+                                    android:layout_marginStart="5dp"
+                                    android:layout_height="wrap_content">
+                                    <androidx.appcompat.widget.AppCompatTextView
+                                        android:id="@+id/txtTodayTimeInfo"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:fontFamily="@font/pretendard_regular"
+                                        android:textSize="13dp"
+                                        android:textColor="#999999"
+                                        tools:text="10:00~22:00"/>
+
+                                    <androidx.appcompat.widget.AppCompatImageView
+                                        android:duplicateParentState="true"
+                                        android:layout_marginStart="5dp"
+                                        android:layout_width="18dp"
+                                        android:layout_height="18dp"
+                                        android:background="@drawable/btn_store_time_open"/>
+
+                                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/imgLogoShop"
+                            android:layout_width="70dp"
+                            android:layout_height="70dp"/>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+                    
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/listShopSalesInfo"
+                        android:visibility="gone"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginEnd="20dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                    </androidx.recyclerview.widget.RecyclerView>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_marginTop="20dp"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginEnd="20dp"
+                        android:background="@drawable/bg_f8f8f8_r6"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtMenu"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/btn_ad_tab"
+                            android:layout_height="match_parent"
+                            android:fontFamily="@font/pretendard_bold"
+                            android:textSize="13dp"
+                            android:textColor="@color/txt_b_999999_s_222222"
+                            android:gravity="center"
+                            android:text="메뉴"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtGallery"
+                            android:background="@drawable/btn_ad_tab"
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="match_parent"
+                            android:fontFamily="@font/pretendard_bold"
+                            android:textSize="13dp"
+                            android:textColor="@color/txt_b_999999_s_222222"
+                            android:gravity="center"
+                            android:text="사진"/>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/listShopMenu"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginEnd="20dp"
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="20dp"
+                        android:visibility="gone"
+                        android:layout_height="wrap_content">
+                    </androidx.recyclerview.widget.RecyclerView>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:layout_marginStart="15dp"
+                        android:layout_marginEnd="15dp"
+                        android:id="@+id/listGallery"
+                        android:visibility="gone"
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="20dp"
+                        android:layout_height="wrap_content">
+                    </androidx.recyclerview.widget.RecyclerView>
+                    
+                </androidx.appcompat.widget.LinearLayoutCompat>
+                
+            </androidx.core.widget.NestedScrollView>
+
+
+
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+
+                <FrameLayout
+                    android:layout_width="0dp"
+                    android:layout_marginEnd="5dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtPetPoint"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_marginTop="25dp"
+                        android:background="@drawable/btn_common_line"
+                        android:fontFamily="@font/pretendard_bold"
+                        android:textSize="13dp"
+                        android:textColor="#2accc8"
+                        android:gravity="center"
+                        tools:text="펫 보내고 20P"/>
+
+                    <include
+                        android:id="@+id/viewPetBubble1"
+                        android:visibility="gone"
+                        layout="@layout/view_bubble_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+                    <include
+                        android:visibility="gone"
+                        android:id="@+id/viewPetBubbleWarning1"
+                        layout="@layout/view_bubble_finish_warning"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+
+                </FrameLayout>
+
+
+                <FrameLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="5dp"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtShopVisitAuthGo"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_marginTop="25dp"
+                        android:background="@drawable/btn_common"
+                        android:fontFamily="@font/pretendard_bold"
+                        android:textSize="13dp"
+                        android:textColor="#ffffff"
+                        android:gravity="center"
+                        tools:text="매장 방문하고 1,000P"/>
+
+                    <include
+                        android:visibility="gone"
+                        android:id="@+id/viewPetBubble2"
+                        layout="@layout/view_bubble_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+                    <include
+                        android:visibility="gone"
+                        android:id="@+id/viewPetBubbleWarning2"
+                        layout="@layout/view_bubble_finish_warning"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp" />
+
+
+                </FrameLayout>
+
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <FrameLayout
+            android:id="@+id/llMenuDetail"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:background="@color/white"
+            android:layout_height="match_parent">
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:background="#d9d9d9"
+                        android:layout_height="wrap_content">
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/listMenuLarge"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"/>
+
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtMenuIndicator"
+                           android:layout_gravity="bottom|center"
+                            android:layout_marginBottom="15dp"
+                            android:background="@drawable/bg_80000000_r999"
+                            android:layout_width="wrap_content"
+                            android:minWidth="34dp"
+                            android:minHeight="20dp"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/pretendard_regular"
+                            android:textSize="13dp"
+                            android:textColor="#ffffff"
+                            android:gravity="center"
+                            tools:text="1/6"/>
+
+
+                    </FrameLayout>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="20dp"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginTop="20dp"
+                        android:id="@+id/txtMenuTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/pretendard_bold"
+                        android:textSize="15dp"
+                        android:textColor="#222222"
+                        tools:text="우유 생크림"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="20dp"
+                        android:layout_marginEnd="20dp"
+                        android:id="@+id/txtMenuContent"
+                        android:layout_marginTop="10dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/pretendard_regular"
+                        android:textSize="13dp"
+                        android:textColor="#222222"
+                        tools:text="텍스트 영역입니다 텍스트영역입니다 텍스트 영역입니다다텍스트 영역입니다 텍스트영역입니다 텍스트 영역입니다다텍스트 영역입니다 텍스트영역입니다 텍스트 영역입니다다텍스트 영역입니다 텍스트영역입니다 텍스트 영역입니다다텍스트 영역입니다 텍스트영역입니다 텍스트 영역입니다다텍스트 영역입니다 텍스트영역입니다 텍스트 영역입니다다텍스트 영역입니다 텍스트영역입니다 텍스트 영역"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="20dp"
+                        android:layout_marginEnd="20dp"
+                        android:id="@+id/txtMenuPrice"
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginBottom="40dp"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/pretendard_bold"
+                        android:textSize="18dp"
+                        android:textColor="#222222"
+                        tools:text="9,000원"/>
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+            </androidx.core.widget.NestedScrollView>
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/imgMenuClose"
+                android:layout_gravity="end"
+                android:layout_marginTop="14dp"
+                android:layout_marginEnd="14dp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/btn_pop_close"/>
+
+
+
+        </FrameLayout>
+
+
+        <FrameLayout
+            android:id="@+id/llGalleryDetail"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:background="@color/white"
+            android:layout_height="match_parent">
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:background="#d9d9d9"
+                        android:layout_height="wrap_content">
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/listGalleryLarge"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            />
+
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtGalleryIndicator"
+                         android:layout_gravity="bottom|center"
+                            android:layout_marginBottom="15dp"
+                            android:background="@drawable/bg_80000000_r999"
+                            android:layout_width="wrap_content"
+                            android:minWidth="34dp"
+                            android:minHeight="20dp"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/pretendard_regular"
+                            android:textSize="13dp"
+                            android:textColor="#ffffff"
+                            android:gravity="center"
+                            tools:text="1/6"/>
+
+
+                    </FrameLayout>
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="20dp"
+                        android:layout_marginEnd="20dp"
+                        android:id="@+id/txtGalleryContent"
+                        android:layout_marginTop="20dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/pretendard_regular"
+                        android:textSize="13dp"
+                        android:textColor="#222222"
+                        tools:text="텍스트 영역입니다 텍스트영역입니다 텍스트 영역입니다다텍스트 영역입니다 텍스트영역입니다 텍스트 영역입니다다텍스트 영역입니다 텍스트영역입니다 텍스트 영역입니다다텍스트 영역입니다 텍스트영역입니다 텍스트 영역입니다다텍스트 영역입니다 텍스트영역입니다 텍스트 영역입니다다텍스트 영역입니다 텍스트영역입니다 텍스트 영역입니다다텍스트 영역입니다 텍스트영역입니다 텍스트 영역"/>
+
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+            </androidx.core.widget.NestedScrollView>
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/imgGallerClose"
+                android:layout_gravity="end"
+                android:layout_marginTop="14dp"
+                android:layout_marginEnd="14dp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/btn_pop_close"/>
+
+
+
+        </FrameLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

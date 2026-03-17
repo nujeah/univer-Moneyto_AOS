@@ -1,0 +1,532 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:fitsSystemWindows="true"
+    android:background="#ffffff"
+    android:orientation="vertical">
+
+
+
+    <include
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:orientation="vertical"
+                android:layout_height="wrap_content">
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="8dp"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:textSize="28dp"
+                        android:gravity="center"
+                        android:textColor="#191E24"
+                        android:text="1 또는 100"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textSize="18dp"
+                        android:textColor="#6B7683"
+                        android:text="100의 행운을 받으세요!"/>
+
+
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_marginTop="19dp"
+                        android:layout_width="235dp"
+                        android:layout_height="77dp"
+                        android:background="@drawable/img_one_hundred_main"/>
+
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_marginStart="25dp"
+                        android:layout_marginTop="20dp"
+                        android:padding="20dp"
+                        android:layout_marginEnd="25dp"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:background="@drawable/bg_one_hundred_comment"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textSize="14dp"
+                            android:textColor="#ffffff"
+                            android:gravity="center"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:text="비나이다...비나이다... 100P 떠주세요..!"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:textSize="16dp"
+                            android:textColor="#ffffff"
+                            android:gravity="center"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:text="더 많이 도전할수록 100P 확률이 늘어나요"/>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_height="wrap_content">
+
+
+                        <com.github.ybq.android.spinkit.SpinKitView
+                            xmlns:app="http://schemas.android.com/apk/res-auto"
+                            style="@style/SpinKitView.Pulse"
+                            app:SpinKit_Color="#2ACCC8"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"/>
+
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:id="@+id/llAdView"
+                            android:layout_width="300dp"
+                            android:layout_height="250dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginBottom="10dp"
+                            android:layout_gravity="center"/>
+
+
+
+
+                    </FrameLayout>
+
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginTop="7dp"
+                        android:layout_height="wrap_content"
+                        >
+
+
+
+                        <com.github.ybq.android.spinkit.SpinKitView
+                            xmlns:app="http://schemas.android.com/apk/res-auto"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            style="@style/SpinKitView.Pulse"
+                            app:SpinKit_Color="#2ACCC8"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"/>
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:id="@+id/llTopAdView"
+                            android:layout_width="320dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_gravity="center"
+                            android:layout_marginBottom="10dp"
+                            android:layout_height="50dp"/>
+
+
+                    </FrameLayout>
+
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:textSize="24dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:textColor="#333D4B"
+                        android:text="내 도전 횟수"/>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_marginTop="14dp"
+                        android:gravity="center_vertical"
+                        android:layout_width="match_parent"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_height="wrap_content">
+
+                        
+                        <FrameLayout
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            android:background="@drawable/bg_f3f4f6_oval">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:layout_width="33dp"
+                                android:layout_height="33dp"
+                                android:background="@drawable/play_perspective_matte"
+                                android:layout_gravity="center"/>
+
+
+
+                        </FrameLayout>
+
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_width="0dp"
+                            android:layout_marginStart="7dp"
+                            android:layout_marginEnd="7dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_weight="1">
+
+
+                            <androidx.appcompat.widget.LinearLayoutCompat
+                                android:id="@+id/txtMissionInfoGo"
+                                android:layout_width="match_parent"
+                                android:gravity="center_vertical"
+                                android:layout_height="wrap_content">
+
+
+                                <androidx.appcompat.widget.AppCompatTextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/lineseedsansskr_bold"
+                                    android:textSize="15dp"
+                                    android:textColor="#333D4B"
+                                    android:text="도전 횟수"/>
+
+
+
+                                <androidx.appcompat.widget.AppCompatImageView
+                                    android:layout_width="16dp"
+                                    android:layout_height="16dp"
+                                    android:background="@drawable/btn_arrow_01" />
+
+
+                            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="match_parent"
+                                android:layout_height="5dp"
+                                android:layout_marginTop="8dp"
+                                app:cardCornerRadius="10dp"
+                                app:cardElevation="0dp">
+
+
+                                <FrameLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent">
+
+                                    <View
+                                        android:layout_width="match_parent"
+                                        android:layout_height="match_parent"
+                                        android:background="#f3f4f6" />
+
+                                    <View
+                                        android:id="@+id/viewMissionValue"
+                                        android:layout_width="0dp"
+                                        android:layout_height="match_parent"
+                                        android:background="@drawable/bg_2accc8_r10" />
+
+                                </FrameLayout>
+
+                            </androidx.cardview.widget.CardView>
+
+
+
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtMissionValue"
+                            android:layout_width="66dp"
+                            android:layout_height="24dp"
+                            android:paddingTop="2dp"
+                            android:textSize="16dp"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:text="4/20"
+                            android:background="@drawable/bg_f3f4f6_r10"
+                            android:textColor="#474747"
+                            android:gravity="center"/>
+
+
+
+
+
+                        
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+
+                    <View
+                        android:layout_marginTop="22dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="14dp"
+                        android:background="#F3F4F6"/>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_marginTop="25dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:textSize="18dp"
+                            android:text="친구와 함께\n머니또 플레이!"
+                            android:textColor="#333D4B"
+                            android:lineSpacingExtra="5dp"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            />
+
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:id="@+id/llKakaoShare"
+                            android:layout_width="36dp"
+                            android:layout_height="36dp"
+                            android:background="@drawable/img_invite_kakao">
+
+
+
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginTop="24dp"
+                        android:background="#E5EAED"/>
+
+
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginTop="25dp"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:textSize="15dp"
+                        android:textColor="#333D4B"
+                        android:text="유의사항"/>
+
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_marginTop="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="3dp"
+                            android:layout_height="3dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_bbbbbb_oval"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_marginStart="7dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:textSize="13dp"
+                            android:textColor="#333D4B"
+                            android:lineSpacingExtra="5sp"
+                            android:text="부적절한 방법으로 이벤트 참여 시 보상 지급이 취소됩니다."/>
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_marginTop="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="3dp"
+                            android:layout_marginTop="5dp"
+                            android:layout_height="3dp"
+                            android:background="@drawable/bg_bbbbbb_oval"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_marginStart="7dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:textSize="13dp"
+                            android:textColor="#333D4B"
+                            android:lineSpacingExtra="5sp"
+                            android:text="해당 이벤트는 별도의 예고 없이 변경 및 종료될 수 있습니다."/>
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_marginTop="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginBottom="120dp"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="3dp"
+                            android:layout_height="3dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/bg_bbbbbb_oval"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_marginStart="7dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/lineseedsansskr_regular"
+                            android:textSize="13dp"
+                            android:textColor="#333D4B"
+                            android:lineSpacingExtra="5sp"
+                            android:text="기타 문제 발생 시 1:1 문의로 문의주시기 바랍니다."/>
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+
+
+
+
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+        </androidx.core.widget.NestedScrollView>
+
+
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:background="@drawable/bg_bottom_new"
+            android:layout_gravity="bottom"
+            android:layout_height="100dp">
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:id="@+id/llMissionGo"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@drawable/btn_common_r15"
+                android:layout_marginTop="30dp"
+                android:gravity="center"
+                android:layout_marginStart="16dp"
+                android:layout_marginBottom="10dp"
+                android:layout_marginEnd="16dp">
+
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/imgMissionGo"
+                    android:layout_width="18dp"
+                    android:visibility="gone"
+                    android:layout_height="18dp"
+                    android:background="@drawable/ico_play" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtMissionGo"
+                    android:layout_marginStart="6dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:fontFamily="@font/lineseedsansskr_bold"
+                    android:textSize="16dp"
+                    android:textColor="@color/txt_b_ffffff_e_919191"
+                    android:gravity="center"
+                    android:text="행운 뽑기"/>
+
+
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <include
+                android:visibility="invisible"
+                android:layout_marginTop="10dp"
+                android:id="@+id/viewPetBubble"
+                layout="@layout/view_bubble_text2"
+                android:layout_width="match_parent"
+                android:layout_height="30dp" />
+
+        </FrameLayout>
+
+
+
+    </FrameLayout>
+
+
+
+
+
+
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

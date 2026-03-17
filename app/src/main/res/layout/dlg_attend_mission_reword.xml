@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/llContent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:clickable="true"
+        android:layout_width="0dp"
+        android:background="@drawable/bg_ffffff_r25"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginStart="9dp"
+        android:layout_marginEnd="9dp"
+        android:layout_marginBottom="9dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_height="wrap_content">
+
+        <View
+            android:layout_marginTop="11dp"
+            android:layout_width="40dp"
+            android:layout_height="3dp"
+            android:background="@drawable/bg_e4e8ea_r3"/>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_height="46dp">
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <FrameLayout
+                    android:id="@+id/llTab1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtTab1"
+                        android:layout_width="match_parent"
+                        android:textSize="14dp"
+                        android:textColor="@color/txt_b_6b7683_s_2cafac"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:gravity="center"
+                        android:text="10일, 20일 보상"
+                        android:layout_height="match_parent"/>
+
+
+                    <View
+                        android:id="@+id/viewTab1"
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:layout_gravity="bottom"
+                        android:background="@drawable/bg_2accc8_r2"/>
+
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/llTab2"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtTab2"
+                        android:layout_width="match_parent"
+                        android:textSize="14dp"
+                        android:textColor="@color/txt_b_6b7683_s_2cafac"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:gravity="center"
+                        android:text="30일 보상"
+                        android:layout_height="match_parent"/>
+
+                    <View
+                        android:id="@+id/viewTab2"
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:layout_gravity="bottom"
+                        android:background="@drawable/bg_2accc8_r2"/>
+
+                </FrameLayout>
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <View
+                android:layout_gravity="bottom"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@drawable/bg_f3f4f6_r1"/>
+
+        </FrameLayout>
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/llAttendMission1020Step"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_marginTop="22dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="22dp"
+            android:gravity="center"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtAttendMissionContent1"
+                android:layout_width="match_parent"
+                android:textSize="20dp"
+                android:textColor="#191E28"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:lineSpacingExtra="5dp"
+                android:text="10일, 20일 연속 방문할 때마다\n특별 보상을 받아요"
+                android:layout_height="wrap_content"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_marginTop="42dp"
+                android:textSize="20dp"
+                android:textColor="#191E28"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:lineSpacingExtra="5dp"
+                android:text="걱정 마세요!"
+                android:layout_height="wrap_content"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_marginTop="3dp"
+                android:textSize="14dp"
+                android:textColor="#6B7683"
+                android:fontFamily="@font/lineseedsansskr_regular"
+                android:lineSpacingExtra="5dp"
+                android:text="도중에 하루 빠져도\n다시 연속 방문 미션에 도전할 수 있어요."
+                android:layout_height="wrap_content"/>
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_marginTop="30dp"
+                android:layout_width="112dp"
+                android:layout_height="112dp"
+                android:background="@drawable/img_gift_box_wrapped_present"/>
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:visibility="visible"
+            android:id="@+id/llAttendMission30StepCycle1"
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_marginTop="22dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="22dp"
+            android:gravity="center"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:gravity="center_vertical"
+                android:layout_height="wrap_content">
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="0dp"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtAttendMissionContent2"
+                        android:layout_width="match_parent"
+                        android:textSize="20dp"
+                        android:textColor="#191E28"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:lineSpacingExtra="5dp"
+                        android:text="30일 연속 방문하면\n특별한 펫, 티노를 받아요"
+                        android:layout_height="wrap_content"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="4dp"
+                        android:textSize="14dp"
+                        android:textColor="#6B7683"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:lineSpacingExtra="5dp"
+                        android:text="티노는 능력치가 뛰어난 특별한 펫이에요."
+                        android:layout_height="wrap_content"/>
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="88dp"
+                    android:layout_height="97dp"
+                    android:background="@drawable/img_gift_tino_present"/>
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_marginTop="27dp"
+                android:textSize="20dp"
+                android:textColor="#191E28"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:lineSpacingExtra="5dp"
+                android:text="티노를 이미 가지고 있나요?"
+                android:layout_height="wrap_content"/>
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_marginTop="6dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:background="@drawable/img_green_check"/>
+                    
+                    <View
+                        android:layout_marginTop="3dp"
+                        android:layout_width="1dp"
+                        android:layout_height="16dp"
+                        android:background="#E7E7E7"/>
+                    
+                </LinearLayout>
+                
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:orientation="vertical"
+                    android:layout_marginStart="6dp"
+                    android:layout_height="wrap_content">
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:textSize="15dp"
+                        android:textColor="#222222"
+                        android:text="500P+미보유 펫 1종을 받아요"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginTop="1dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textSize="12dp"
+                        android:textColor="#222222"
+                        android:text="기본 500P와 보유하고 있지 않은 펫 1종을 함께 받아요."/>
+
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_marginTop="14dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="15dp"
+                        android:layout_height="15dp"
+                        android:background="@drawable/img_green_check"/>
+
+                    <View
+                        android:layout_marginTop="3dp"
+                        android:layout_width="1dp"
+                        android:layout_height="48dp"
+                        android:background="#E7E7E7"/>
+
+                </LinearLayout>
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:orientation="vertical"
+                    android:layout_marginStart="6dp"
+                    android:layout_height="wrap_content">
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:textSize="15dp"
+                        android:textColor="#222222"
+                        android:text="만약 모든 펫을 가지고 있다면 800P 받아요"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginTop="1dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:lineSpacingExtra="5dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textSize="12dp"
+                        android:textColor="#222222"
+                        android:text="전설의 펫은 연속 방문 보상으로 지급되지 않아요.\n전설의 펫을 제외한 나머지 모든 펫을 가지고 있어도 800P\n받아요."/>
+
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/llAttendMission30StepCycleNot1"
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="22dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="22dp"
+            android:gravity="center"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:textSize="20dp"
+                android:textColor="#191E28"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:lineSpacingExtra="5dp"
+                android:text="30일 연속 쓰다듬기 성공하면\n큰 액수의 포인트를 받아요"
+                android:layout_height="wrap_content"/>
+
+
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="23dp"
+                android:layout_height="wrap_content">
+
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="81dp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="27dp"
+                    android:layout_height="81dp"
+                    android:background="@drawable/img_gift_point_present"/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="110dp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_height="43dp"
+                    android:gravity="center_horizontal"
+                    android:background="@drawable/img_gift_point_present_marker">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="8dp"
+                        android:gravity="center_horizontal"
+                        android:layout_height="17dp"
+                        android:textSize="13dp"
+                        android:textColor="#222222"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:text="최대 1만 포인트"/>
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+            </FrameLayout>
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtConfirm"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_2accc8_r14"
+            android:fontFamily="@font/lineseedsansskr_bold"
+            android:gravity="center"
+            android:text="확인했어요"
+            android:textColor="#ffffff"
+            android:textSize="15dp" />
+
+
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

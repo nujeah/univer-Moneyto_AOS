@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+    <include
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_weight="1">
+
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="140dp"
+            android:layout_height="100dp"
+            android:background="@drawable/img_receipt"/>
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtShopNameTitle"
+            android:layout_width="match_parent"
+            android:layout_marginTop="30dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_bold"
+            android:textSize="18dp"
+            android:textColor="#222222"
+            android:lineSpacingExtra="4dp"
+            android:gravity="center_horizontal"
+            tools:text="노티드 회기점에 가서\n방문 영수증을 인증하면 포인트를 얻어요 :)"/>
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/txtShopVisitAuthTakeCameraGo"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="30dp"
+        android:layout_marginEnd="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:fontFamily="@font/pretendard_bold"
+        android:textSize="15dp"
+        android:textColor="#ffffff"
+        android:gravity="center"
+        android:background="@drawable/btn_common"
+        android:text="영수증 인증"/>
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

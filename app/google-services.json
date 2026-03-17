@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "880772932467",
+    "project_id": "univer-catcit",
+    "storage_bucket": "univer-catcit.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:880772932467:android:3ca4bb5b3dd1404d19db06",
+        "android_client_info": {
+          "package_name": "com.univer.catchit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "880772932467-b1lqhk7k61fo10796uoouiepkmcrcmts.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.univer.catchit",
+            "certificate_hash": "f060b235343cda9663895674db836f519a586d14"
+          }
+        },
+        {
+          "client_id": "880772932467-r9cdbf84q22m2tm5tnvjsoptg185e2pq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.univer.catchit",
+            "certificate_hash": "8eae1edf3cb868e60e28414e88c3baad01338c55"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBiLkRMclVLo7ImSmJBB5k3-57frGz3qOg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "880772932467-03m3gett9i3us9iaaf6pl09nnc79c7dm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.univer.catchit"
+              }
+            }
+          ]
+        }
+      },
+      "admob_app_id": "ca-app-pub-8837781914919958~1431741718"
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+    <include
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtWithdrawalTitle"
+                android:layout_marginTop="30dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pretendard_bold"
+                android:textSize="26dp"
+                android:textColor="#222222"
+                android:lineSpacingExtra="6dp"
+                />
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/listWithdrawalReason"
+                android:layout_width="match_parent"
+                android:layout_marginTop="15dp"
+                tools:listitem="@layout/item_withdrawal_reason"
+                tools:itemCount="3"
+                android:layout_height="wrap_content">
+
+            </androidx.recyclerview.widget.RecyclerView>
+
+
+            <com.univer.catchit.view.custom.CustomLineEditView
+                android:visibility="gone"
+                android:id="@+id/viewDirectInput"
+                android:layout_marginTop="12dp"
+                android:layout_width="match_parent"
+                app:hintTitle="내용을 입력해주세요."
+                android:layout_height="150dp"
+                app:isMultiline="true"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtWithdrawalStop"
+                android:layout_marginTop="30dp"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:fontFamily="@font/pretendard_bold"
+                android:textSize="15dp"
+                android:textColor="#ffffff"
+                android:gravity="center"
+                android:background="@drawable/btn_common"
+                android:text="머니또와 계속 함께할게요"/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtWithdrawalGo"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:fontFamily="@font/pretendard_bold"
+                android:textSize="15dp"
+                android:textColor="#2accc8"
+                android:gravity="center"
+                android:background="@drawable/btn_common_line"
+                android:text="포인트 포기하고 탈퇴할래요"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="30dp"/>
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.core.widget.NestedScrollView>
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

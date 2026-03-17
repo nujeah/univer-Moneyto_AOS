@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="CustomEditView">
+        <attr name="hintTitle" format="string"/>
+        <attr name="isPassword" format="boolean"/>
+        <attr name="isEmail" format="boolean"/>
+        <attr name="isDone" format="boolean"/>
+        <attr name="errorTitle" format="string"/>
+        <attr name="guideTitle" format="string"/>
+        <attr name="rightTitle" format="string"/>
+        <attr name="isPhone" format="boolean"/>
+        <attr name="isReadOnly" format="boolean"/>
+        <attr name="isNumber" format="boolean"/>
+        <attr name="isHour" format="boolean"/>
+        <attr name="isMonry" format="boolean"/>
+        <attr name="maxLength" format="integer"/>
+        <attr name="isMultiline" format="boolean"/>
+        <attr name="isBgline" format="boolean"/>
+        <attr name="isMultiline2" format="boolean"/>
+        <attr name="isSearchIcon" format="boolean"/>
+        <attr name="isDelete" format="boolean"/>
+    </declare-styleable>
+
+    <declare-styleable name="RadiusImageView">
+        <attr name="riCornerRadius" format="dimension" />
+    </declare-styleable>
+
+
+</resources>

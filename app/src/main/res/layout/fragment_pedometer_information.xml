@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+    <include
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginTop="30dp"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_bold"
+            android:textSize="15dp"
+            android:textColor="#222222"
+            android:text="서비스 안내"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_regular"
+            android:textSize="13dp"
+            android:layout_marginTop="10dp"
+            android:textColor="#222222"
+            android:lineSpacingExtra="5dp"
+            android:text="만보기는 매일 내 걸음수와 내 펫의 걸음수의 합에 따라 포인트를 획득할 수 있는 서비스예요."/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_bold"
+            android:textSize="15dp"
+            android:layout_marginTop="25dp"
+            android:textColor="#222222"
+            android:text="미션 및 포인트 수령 안내"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_regular"
+            android:textSize="13dp"
+            android:layout_marginTop="10dp"
+            android:textColor="#222222"
+            android:lineSpacingExtra="5dp"
+            android:text="매일마다 내 걸음수와 내 펫의 걸음수의 합이 목표 걸음수를 달성하면 포인트 획득 버튼이 활성화돼요. 활성화된 포인트 버튼을 누르면 버튼에 표시된 포인트 액수만큼 포인트를 획득할 수 있어요.\n\n걸음수는 한국 시간 기준 매일 자정(12:00, KST) 초기화되며, 걸음수가 초기화된 이후에는 이전에 활성화 되어 있던 만보기 포인트를 획득할 수 없어요.\n\n목표 걸음수와 목표 걸음수별로 획득 가능한 포인트 액수는 [서비스 이용약관]에 따라 별도 공지 없이 변경될 수 있어요."/>
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

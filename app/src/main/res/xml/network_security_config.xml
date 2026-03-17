@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">13.125.252.83</domain>
+        <domain includeSubdomains="true">52.78.187.219</domain>
+        <domain includeSubdomains="true">moneyto.info</domain>
+        <domain includeSubdomains="true">mqtt.tabara.kr</domain>
+        <domain includeSubdomains="true">naver.com</domain>
+        <domain includeSubdomains="true">naver.net</domain>
+    </domain-config>
+</network-security-config>

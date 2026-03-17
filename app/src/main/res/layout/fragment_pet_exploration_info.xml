@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:fitsSystemWindows="true"
+    android:background="#ffffff"
+    android:orientation="vertical">
+
+
+
+    <include
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:orientation="vertical"
+                android:layout_height="wrap_content">
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="8dp"
+                    android:layout_height="wrap_content"
+                    android:textSize="20dp"
+                    android:fontFamily="@font/lineseedsansskr_bold"
+                    android:textColor="#333D4B"
+                    android:text="펫 탐험대에 대해\n알기 쉽게 알려드릴게요"
+                    android:lineSpacingExtra="7dp"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="20dp"
+                    android:layout_height="wrap_content"
+                    android:textSize="18dp"
+                    android:fontFamily="@font/lineseedsansskr_regular"
+                    android:textColor="#333D4B"
+                    android:text="탐험대는 우리가 자는 동안, 쉬는 동안, 일하는 동안 펫이 대신 열심히 돌아다니며 자동으로 리워드를 모아오는 기능이에요."
+                    android:lineSpacingExtra="7dp"/>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="30dp"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/check_contained"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="4dp"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textColor="#333D4B"
+                        android:text="펫별로 탐험 출발 시간 기준으로 하루에 1회씩만 가능해요. "
+                        android:lineSpacingExtra="7dp"/>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="30dp"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/check_contained"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="4dp"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textColor="#333D4B"
+                        android:text="펫 등급이 높을수록 예상 획득 보상이 커져요."
+                        android:lineSpacingExtra="7dp"/>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="30dp"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/check_contained"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="4dp"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textColor="#333D4B"
+                        android:text="획득 포인트는 &lt;오늘 남은 지도 포인트&gt; 한도에 포함되며, 더욱 편하게 포인트를 수집할 수 있어요."
+                        android:lineSpacingExtra="7dp"/>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="30dp"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/check_contained"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="4dp"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textColor="#333D4B"
+                        android:text="보너스 보상은 &lt;오늘 남은 지도 포인트&gt; 한도에 포함되지 않는 추가 보상이에요."
+                        android:lineSpacingExtra="7dp"/>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="30dp"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/check_contained"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="4dp"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textColor="#333D4B"
+                        android:text="광고 1회 시청할 때마다 탐험 시간이 줄어요. 펫 등급이 높을수록 줄어드는 시간이 커요."
+                        android:lineSpacingExtra="7dp"/>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="30dp"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/check_contained"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginStart="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="4dp"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textColor="#333D4B"
+                        android:text="탐험을 다녀온 펫은 체력이 소진되지 않아요."
+                        android:lineSpacingExtra="7dp"/>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="50dp"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:background="@drawable/check_contained_purple"
+                        />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtLastInformation"
+                        android:layout_marginStart="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="4dp"
+                        android:layout_height="wrap_content"
+                        android:textSize="15dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:textColor="#333D4B"
+                        android:text="곧 포인트 뿐만 아니라 신비한 무언가를 주워올 수 있게 될지도 몰라요."
+                        android:lineSpacingExtra="7dp"/>
+
+
+                </LinearLayout>
+
+
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+        </androidx.core.widget.NestedScrollView>
+
+
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:background="@drawable/bg_bottom_new"
+            android:layout_gravity="bottom"
+            android:layout_height="100dp">
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:id="@+id/llConfirm"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@drawable/btn_common_new_r15"
+                android:layout_marginTop="30dp"
+                android:gravity="center"
+                android:layout_marginStart="16dp"
+                android:layout_marginBottom="10dp"
+                android:layout_marginEnd="16dp">
+
+
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_marginStart="6dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:fontFamily="@font/lineseedsansskr_bold"
+                    android:textSize="16dp"
+                    android:textColor="@color/txt_b_ffffff_e_919191"
+                    android:gravity="center"
+                    android:text="확인했어요"/>
+
+
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+            <include
+                android:visibility="invisible"
+                android:layout_marginTop="5dp"
+                android:id="@+id/viewPetBubble"
+                layout="@layout/view_bubble_text"
+                android:layout_width="match_parent"
+                android:layout_height="40dp" />
+
+        </FrameLayout>
+
+
+
+    </FrameLayout>
+
+
+
+
+
+
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

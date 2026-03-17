@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llContent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="9dp"
+        android:layout_marginEnd="9dp"
+        android:clickable="true"
+        android:orientation="vertical"
+        app:cardCornerRadius="25dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="40dp"
+                android:layout_marginEnd="14dp">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="15dp"
+                    app:cardCornerRadius="25dp"
+                    app:cardElevation="0dp">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtFinishMessage"
+                        android:layout_width="match_parent"
+                        android:minHeight="80dp"
+                        android:gravity="center"
+                        android:layout_height="wrap_content"
+                        android:background="#EFF6FF"
+                        android:textColor="#5B626F"
+                        android:textSize="17dp"
+                        android:lineHeight="25dp"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        tools:text="꿀잠 자는 동안 제가 리워드 주워왔어요.\n저 잘했죠?"
+                        android:paddingTop="16dp"
+                        android:paddingBottom="14dp" />
+
+
+                </androidx.cardview.widget.CardView>
+                
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_gravity="bottom|center"
+                    android:background="@drawable/img_exploration_polygon"/>
+
+
+            </FrameLayout>
+
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/imgPet"
+                android:layout_width="200dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="12dp" />
+
+
+
+
+            <LinearLayout
+                android:layout_marginTop="20dp"
+                android:layout_width="match_parent"
+                android:gravity="center"
+                android:layout_height="wrap_content">
+
+
+                <FrameLayout
+                    android:id="@+id/llBasicPoint"
+                    android:layout_width="120dp"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_marginTop="10dp"
+                        android:layout_width="120dp"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:background="@drawable/bg_f3f4f6_r15"
+                        android:layout_height="120dp">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:background="@drawable/img_point03"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtBasicPoint"
+                            android:layout_width="match_parent"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:textColor="#5B626F"
+                            android:minHeight="30dp"
+                            tools:text="3P"
+                            android:textSize="17dp"
+                            android:gravity="center"
+                            android:layout_height="wrap_content"/>
+                        
+                    </LinearLayout>
+
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/llBonusPoint"
+                    android:layout_width="120dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_marginTop="10dp"
+                        android:layout_width="120dp"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:background="@drawable/bg_f3f4f6_r15"
+                        android:layout_height="120dp">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:background="@drawable/img_point03"/>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtBonusPoint"
+                            android:layout_width="match_parent"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:textColor="#5B626F"
+                            android:minHeight="30dp"
+                            tools:text="3P"
+                            android:textSize="17dp"
+                            android:gravity="center"
+                            android:layout_height="wrap_content"/>
+
+                    </LinearLayout>
+
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_gravity="center_horizontal"
+                        android:background="@drawable/bg_ffd804_r8"
+                        android:layout_width="50dp"
+                        android:layout_height="20dp"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:textColor="#ffffff"
+                        android:textSize="13dp"
+                        android:gravity="center"
+                        android:text="보너스!"/>
+
+
+                </FrameLayout>
+
+
+            </LinearLayout>
+
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtConfirm"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/btn_common_r15"
+                android:fontFamily="@font/pretendard_bold"
+                android:gravity="center"
+                android:text="수고했어"
+                android:textColor="#ffffff"
+                android:textSize="15dp" />
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

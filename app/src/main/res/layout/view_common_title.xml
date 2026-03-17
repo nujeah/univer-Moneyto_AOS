@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/imgBack"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_gravity="center_vertical"
+        android:layout_marginStart="7dp"
+        android:background="@drawable/btn_back"
+        android:visibility="gone" />
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/llEditBox"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="51dp"
+        android:background="@drawable/bg_f8f8f8_r12"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginBottom="8dp">
+
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/edCommon"
+            android:layout_width="0dp"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="15dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@null"
+            android:backgroundTint="@android:color/transparent"
+            android:fontFamily="@font/pretendard_regular"
+            android:lines="1"
+            android:hint="상품 검색"
+            android:singleLine="true"
+            android:imeOptions="actionSearch"
+            android:textColor="#222222"
+            android:textColorHint="#bbbbbb"
+            android:textCursorDrawable="@drawable/color_cursor"
+            android:textSize="15dp" />
+
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/llEditDelete"
+            android:layout_width="36dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:background="@drawable/btn_search_delete" />
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/imgBackWhite"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_gravity="center_vertical"
+        android:layout_marginStart="7dp"
+        android:background="@drawable/btn_back_w"
+        android:visibility="gone" />
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end|center">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/imgSearch"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="11dp"
+            android:background="@drawable/btn_search"
+            android:visibility="gone" />
+
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/imgClose"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="7dp"
+            android:background="@drawable/btn_close_02"
+            android:visibility="gone" />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/txtTitle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fontFamily="@font/lineseedsansskr_bold"
+        android:gravity="center"
+        android:textColor="#222222"
+        android:textSize="15dp"
+        tools:text="적립 내역" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/txtTitleWhite"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fontFamily="@font/lineseedsansskr_bold"
+        android:gravity="center"
+        android:textColor="#ffffff"
+        android:textSize="15dp"
+        tools:text="마이페이지" />
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/imgGuide"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_gravity="end|center"
+        android:layout_marginEnd="7dp"
+        android:background="@drawable/btn_guide"
+        android:visibility="gone" />
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/llCurrentPoint"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:layout_gravity="end|center"
+        android:gravity="center"
+        android:layout_height="26dp">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:background="@drawable/img_point_04"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtCurrentPoint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/lineseedsansskr_bold"
+            android:textSize="15dp"
+            android:textColor="#2cafac"
+            tools:text="2,130P"/>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/imgShare"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:layout_gravity="center_vertical|end"
+        android:layout_marginEnd="7dp"
+        android:background="@drawable/img_title_share"
+        android:visibility="gone" />
+
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/txtShareTitle"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginEnd="16dp"
+        android:fontFamily="@font/lineseedsansskr_regular"
+        android:gravity="center"
+        android:layout_gravity="end"
+        android:textColor="#191E24"
+        android:textSize="15dp"
+        android:text="공유" />
+
+
+
+</FrameLayout>

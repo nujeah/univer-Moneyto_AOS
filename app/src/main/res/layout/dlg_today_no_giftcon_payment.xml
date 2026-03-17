@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/llContent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:clickable="true"
+        android:orientation="vertical"
+        app:cardCornerRadius="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical">
+
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="213dp"
+                android:layout_marginTop="44dp"
+                android:layout_height="166dp"
+                android:background="@drawable/_img_gift_payment_x" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_marginTop="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:textSize="18dp"
+                android:textColor="#222222"
+                android:gravity="center"
+                android:text="기프티콘은 하루 최대\n80,000P까지만 구매할 수 있어요."/>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_marginTop="27dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/lineseedsansskr_regular"
+                android:textSize="15dp"
+                android:textColor="#999999"
+                android:gravity="center"
+                android:lineSpacingExtra="5dp"
+                android:text="내일 다시 기프티콘을 구매해주세요.\n안정적인 쿠폰 제공을 위해 기프티콘은\n하루 최대 8만 포인트까지 구매할 수 있어요."/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="40dp"
+                android:background="#dedede" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtConfirm"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:fontFamily="@font/pretendard_bold"
+                android:gravity="center"
+                android:text="확인"
+                android:textColor="#222222"
+                android:textSize="15dp" />
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

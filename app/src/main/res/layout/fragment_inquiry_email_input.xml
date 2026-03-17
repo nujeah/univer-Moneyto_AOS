@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+    <include
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="40dp"
+        android:orientation="vertical"
+        android:layout_marginEnd="12dp"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_semibold"
+            android:textSize="18dp"
+            android:textColor="#222222"
+            android:lineSpacingExtra="6dp"
+            android:text="답변을 받을 이메일 주소를 입력하세요."/>
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="match_parent"
+            android:layout_marginTop="20dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_regular"
+            android:textSize="13dp"
+            android:textColor="#666666"
+            android:text="이메일"/>
+
+        <com.univer.catchit.view.custom.CustomEditView
+            android:id="@+id/viewEmail"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            app:isEmail="true"
+            app:hintTitle="이메일"
+            app:isDelete="true"
+            android:layout_marginTop="4dp">
+        </com.univer.catchit.view.custom.CustomEditView>
+
+
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/txtInquiryWrite"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="30dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:textColor="#ffffff"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="문의 접수"
+        android:background="@drawable/btn_common"
+        android:fontFamily="@font/pretendard_bold"
+        android:textSize="15dp"
+        android:gravity="center"/>
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

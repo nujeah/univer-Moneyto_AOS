@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/llWithdrawalReason"
+        android:layout_marginTop="15dp"
+        android:layout_width="match_parent"
+        android:gravity="center"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:duplicateParentState="true"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:background="@drawable/radio_common"/>
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtWithdrawalReason"
+            android:layout_marginStart="7dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_regular"
+            android:textSize="15dp"
+            android:textColor="#222222"
+            />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/llReasonSubInfo"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_marginTop="12dp"
+        android:orientation="vertical"
+        android:background="@drawable/bg_f8f8f8_r12"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_regular"
+            android:textSize="13dp"
+            android:textColor="#666666"
+            android:lineSpacingExtra="5dp"
+            android:text="머니또 팀에서 더 많은 쿠폰을 구경하실 수 있도록 열심히 준비하고 있어요! 조금만 기다려 주세요. 포인트를 모으고 계시면 금방 준비해드릴게요."/>
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_regular"
+            android:textSize="13dp"
+            android:textColor="#666666"
+            android:lineSpacingExtra="5dp"
+            android:text="혹시 원하는 상품이 있으시다면 1:1 문의를 남겨주세요. 우선적으로 준비하도록 할게요! (예: 메가커피, 매머드커피, 버거킹 등)"/>
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtWithdrawalPointGo"
+            android:layout_marginTop="30dp"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_bold"
+            android:textSize="13dp"
+            android:textColor="#2cafac"
+            android:lineSpacingExtra="5dp"
+            android:text="포인트 모으러 가기"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtWithdrawalInquiryGo"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_bold"
+            android:textSize="13dp"
+            android:textColor="#2cafac"
+            android:lineSpacingExtra="5dp"
+            android:text="1:1 문의하러 가기"/>
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/llReasonSubInfo2"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_marginTop="12dp"
+        android:orientation="vertical"
+        android:background="@drawable/bg_f8f8f8_r12"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_regular"
+            android:textSize="13dp"
+            android:textColor="#666666"
+            android:lineSpacingExtra="5dp"
+            android:text="회원탈퇴를 하지 않고도 다른 펫을 얻거나 변경할 수 있어요! 친구초대를 하면 새로운 펫을 얻을 수 있고, 기존에 선택한 펫이 마음에 들지 않는다면 변경도 가능해요."/>
+
+
+
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtWithdrawalInviteGo"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="20dp"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pretendard_bold"
+            android:textSize="13dp"
+            android:textColor="#2cafac"
+            android:lineSpacingExtra="5dp"
+            android:text="친구초대하고 새로운 펫 얻으러 가기"/>
+
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/llReasonSubInfo3"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_marginTop="12dp"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:background="@drawable/bg_f8f8f8_r12"
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="15dp"
+                android:layout_marginBottom="15dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pretendard_regular"
+                android:textSize="13dp"
+                android:textColor="#666666"
+                android:lineSpacingExtra="5dp"
+                android:text="물론 그냥 탈퇴하셔도 되지만, 잘 이용하지 않게 된 이유를 나눠주실 수 있을까요?\n주신 의견은 한 글자도 빼놓지 않고 꼼꼼히 읽어볼게요.\n\n반드시 더 나은 머니또가 될 수 있도록 할게요."/>
+
+
+        </LinearLayout>
+
+        <com.univer.catchit.view.custom.CustomLineEditView
+            android:id="@+id/viewReasonSubInfo3"
+            android:layout_marginTop="12dp"
+            android:layout_width="match_parent"
+            app:hintTitle="잘 이용하지 않는 이유를 적어주세요."
+            android:layout_height="80dp"
+            app:isMultiline="true"/>
+
+
+
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

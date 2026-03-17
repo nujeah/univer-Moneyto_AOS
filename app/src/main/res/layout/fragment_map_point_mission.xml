@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:ads="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f3f4f6"
+    android:fitsSystemWindows="true"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".view.screen.splash.activity.SplashActivity">
+
+
+    <include
+
+        android:id="@+id/viewTitle"
+        layout="@layout/view_common_title"
+        android:layout_width="match_parent"
+        android:layout_height="58dp" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="16dp"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:gravity="center_vertical"
+                android:text="획득 가능한 지도 포인트"
+                android:textColor="#333D4B"
+                android:textSize="20dp" />
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="16dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp">
+
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:paddingBottom="17dp"
+                    android:paddingTop="17dp"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_marginStart="17dp"
+                        android:layout_marginEnd="17dp"
+                        android:textSize="20dp"
+                        android:layout_marginTop="10dp"
+                        android:textColor="#333D4B"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:text="현재 하루 최대"
+                        android:gravity="center"
+                        android:layout_height="wrap_content"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtTodayMaxPoint"
+                        android:layout_marginStart="17dp"
+                        android:layout_marginEnd="17dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_width="match_parent"
+                        android:textSize="48dp"
+                        android:textColor="#333D4B"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:gravity="center"
+                        android:layout_height="wrap_content"/>
+
+
+                    <FrameLayout
+                        android:id="@+id/llTodayPointIndicator"
+                        android:layout_width="120dp"
+                        android:layout_marginTop="15dp"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="5dp"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtUpAblePoint"
+                            android:layout_width="match_parent"
+                            android:layout_height="22dp"
+                            android:text="곧 더 늘릴 수 있어요!"
+                            android:textColor="#ffffff"
+                            android:gravity="center"
+                            android:textSize="10dp"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:background="@drawable/bg_2accc8_r15"/>
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:layout_width="9dp"
+                            android:layout_height="10dp"
+                            android:background="@drawable/ic_polygon"
+                            android:layout_marginTop="18dp"
+                            android:layout_gravity="center|bottom"/>
+
+
+                    </FrameLayout>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="match_parent"
+                        android:layout_marginStart="53dp"
+                        android:layout_marginEnd="53dp"
+                        app:cardElevation="0dp"
+                        app:cardCornerRadius="8dp"
+                        android:layout_height="15dp">
+
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:background="#f3f4f6"/>
+
+                            <View
+                                android:id="@+id/viewTodayMapObtainPoint"
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:background="@drawable/bg_progress_bar"/>
+
+                        </FrameLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="20dp"
+                        android:textSize="14dp"
+                        android:gravity="center"
+                        android:layout_marginStart="17dp"
+                        android:layout_marginEnd="17dp"
+                        android:lineSpacingExtra="5dp"
+                        android:textColor="#333D4B"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        android:text="펫 모으고 최대 획득 포인트 늘리기"
+                        android:layout_height="wrap_content"/>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/txtPetObtainGoInvite"
+                        android:layout_width="match_parent"
+                        android:layout_marginStart="17dp"
+                        android:layout_marginEnd="17dp"
+                        android:layout_height="50dp"
+                        android:layout_marginTop="12dp"
+                        android:fontFamily="@font/pretendard_bold"
+                        android:background="@drawable/btn_common_r20"
+                        android:textSize="15dp"
+                        android:textColor="#ffffff"
+                        android:gravity="center"
+                        android:text="친구 초대하고 펫 모으기"/>
+
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+            </androidx.cardview.widget.CardView>
+
+
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginEnd="16dp"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:gravity="center_vertical"
+                android:text="현재 보유한 펫"
+                android:textColor="#333D4B"
+                android:textSize="20dp" />
+
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginTop="10dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp">
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:paddingTop="15dp"
+                    android:paddingBottom="20dp"
+                    android:paddingStart="17dp"
+                    android:orientation="vertical"
+                    android:layout_height="wrap_content">
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:layout_width="match_parent"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="17dp"
+                        android:gravity="center_vertical"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtLenendPetHaveCnt"
+                            android:layout_width="wrap_content"
+                            android:textSize="18dp"
+                            android:textColor="#333D4B"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            tools:text="전설의 펫 보유 현황 1종"
+                            android:layout_height="wrap_content"/>
+
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/txtLegendAddPoint"
+                            android:layout_width="wrap_content"
+                            android:minWidth="106dp"
+                            android:gravity="center"
+                            android:layout_marginStart="7dp"
+                            android:background="@drawable/bg_ffb623_r15"
+                            android:textSize="14dp"
+                            android:textColor="#ffffff"
+                            android:fontFamily="@font/lineseedsansskr_bold"
+                            android:layout_height="22dp"/>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/listPetLegend"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+
+
+
+                    <androidx.appcompat.widget.LinearLayoutCompat
+                        android:id="@+id/llLevel3Pet"
+                        android:visibility="visible"
+                        android:layout_width="match_parent"
+                        android:orientation="vertical"
+                        android:layout_height="wrap_content">
+
+                        <androidx.appcompat.widget.LinearLayoutCompat
+                            android:layout_width="match_parent"
+                            android:layout_marginTop="25dp"
+                            android:layout_marginEnd="17dp"
+                            android:gravity="center_vertical"
+                            android:layout_height="wrap_content">
+
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/txtLevel3BasicPetHaveCnt"
+                                android:layout_width="wrap_content"
+                                android:textSize="18dp"
+                                android:textColor="#333D4B"
+                                android:fontFamily="@font/lineseedsansskr_bold"
+                                tools:text="Lv.3 펫 보유 현황 3종"
+                                android:layout_height="wrap_content"/>
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/txtLevel3AddPoint"
+                                android:layout_width="wrap_content"
+                                android:minWidth="106dp"
+                                android:gravity="center"
+                                android:layout_marginStart="7dp"
+                                android:background="@drawable/bg_2accc8_r15"
+                                android:textSize="14dp"
+                                android:textColor="#ffffff"
+                                android:fontFamily="@font/lineseedsansskr_bold"
+                                android:layout_height="22dp"/>
+                        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/listPetBasicLevel3"
+                            android:layout_marginTop="5dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+
+
+                    </androidx.appcompat.widget.LinearLayoutCompat>
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_marginTop="25dp"
+                        android:id="@+id/txtBasicPetHaveCnt"
+                        android:layout_width="match_parent"
+                        android:textSize="18dp"
+                        android:textColor="#333D4B"
+                        android:fontFamily="@font/lineseedsansskr_bold"
+                        tools:text="성장 중인 펫 보유 현황 3종"
+                        android:layout_height="wrap_content"/>
+
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/listPetBasic"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginEnd="16dp"
+                android:fontFamily="@font/lineseedsansskr_bold"
+                android:gravity="center_vertical"
+                android:text="포인트 늘리는 방법"
+                android:textColor="#333D4B"
+                android:textSize="20dp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/listPointCondition"
+                android:layout_width="match_parent"
+                android:layout_marginTop="10dp"
+                android:layout_height="wrap_content">
+
+            </androidx.recyclerview.widget.RecyclerView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="14dp"
+                android:layout_marginBottom="12dp"
+                android:layout_marginEnd="16dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                android:layout_height="wrap_content">
+
+                <com.github.ybq.android.spinkit.SpinKitView
+                    xmlns:app="http://schemas.android.com/apk/res-auto"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    style="@style/SpinKitView.Pulse"
+                    app:SpinKit_Color="#2ACCC8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:id="@+id/llAdView"
+                    android:layout_width="320dp"
+                    android:layout_height="50dp"
+                    android:layout_gravity="center"/>
+
+            </androidx.cardview.widget.CardView>
+
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.core.widget.NestedScrollView>
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>

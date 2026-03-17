@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/llContent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+
+
+    <androidx.cardview.widget.CardView
+        android:clickable="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        android:layout_width="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:cardCornerRadius="12dp"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:paddingTop="15dp"
+                android:paddingBottom="11dp"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="18dp"
+                    android:textSize="12dp"
+                    android:textColor="#9295A1"
+                    android:fontFamily="@font/lineseedsansskr_regular"
+                    android:text="환불 규정"/>
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:layout_width="match_parent"
+                    android:layout_marginTop="8dp"
+                    android:layout_height="wrap_content"
+                    android:textSize="10dp"
+                    android:textColor="#9295A1"
+                    android:lineSpacingExtra="5dp"
+                    android:fontFamily="@font/lineseedsansskr_regular"
+                    android:text="유료 콘텐츠를 구매한 회원은 구매일로부터 7일 이내에 환불을 할 수 있습니다.\n\n단, 다음에 해당하는 경우에는 환불할 수 없습니다."/>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="3dp"
+                        android:layout_height="3dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="10dp"
+                        android:background="@drawable/bg_9295a1_oval" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="7dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:lineSpacingExtra="5dp"
+                        android:text="구매 즉시 사용되거나 적용되는 유료 콘텐츠"
+                        android:textColor="#9295A1"
+                        android:textSize="10dp" />
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="3dp"
+                        android:layout_height="3dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/bg_9295a1_oval" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="7dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:lineSpacingExtra="5dp"
+                        android:text="추가혜택이 제공되는 경우에 그 추가 혜택이 사용된 콘텐츠"
+                        android:textColor="#9295A1"
+                        android:textSize="10dp" />
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+
+                <androidx.appcompat.widget.LinearLayoutCompat
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp">
+
+                    <androidx.appcompat.widget.AppCompatImageView
+                        android:layout_width="3dp"
+                        android:layout_height="3dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="5dp"
+                        android:background="@drawable/bg_9295a1_oval" />
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="7dp"
+                        android:fontFamily="@font/lineseedsansskr_regular"
+                        android:lineSpacingExtra="5dp"
+                        android:text="구매행위를 사용으로 볼 수 있거나 구매 시 효용이 결정되는 콘텐츠의 구매행위가 있는 경우"
+                        android:textColor="#9295A1"
+                        android:textSize="10dp" />
+
+                </androidx.appcompat.widget.LinearLayoutCompat>
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#dedede"/>
+
+
+            <androidx.appcompat.widget.LinearLayoutCompat
+                android:layout_width="match_parent"
+                android:layout_height="50dp">
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtNoShowTodayAd"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:visibility="gone"
+                    android:layout_height="match_parent"
+                    android:fontFamily="@font/pretendard_bold"
+                    android:textSize="15dp"
+                    android:text="오늘 그만 보기"
+                    android:textColor="#222222"
+                    android:gravity="center"/>
+
+                <View
+                    android:visibility="gone"
+                    android:id="@+id/viewDiv"
+                    android:layout_width="1dp"
+                    android:layout_height="match_parent"
+                    android:background="#dedede"/>
+
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/txtClose"
+                    android:layout_width="match_parent"
+                    android:text="닫기"
+                    android:layout_height="50dp"
+                    android:fontFamily="@font/lineseedsansskr_bold"
+                    android:textSize="15dp"
+                    android:textColor="#222222"
+                    android:gravity="center"/>
+
+
+            </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

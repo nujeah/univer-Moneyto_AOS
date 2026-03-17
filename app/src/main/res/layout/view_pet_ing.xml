@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fullscreen_loading"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical|center_horizontal"
+    android:orientation="horizontal">
+
+    <FrameLayout
+        android:layout_marginStart="10dp"
+        android:layout_width="60dp"
+        android:layout_height="60dp">
+
+        <com.mikhaellopez.circularprogressbar.CircularProgressBar
+            android:id="@+id/circularPetProgressBar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:cpb_background_progressbar_color="@android:color/transparent"
+            app:cpb_background_progressbar_width="0dp"
+            app:cpb_progress_direction="to_right"
+            app:cpb_progressbar_color="#d87a32"
+            app:cpb_progressbar_width="4dp"
+            app:cpb_progress_max="100"
+            app:cpb_progress="30"
+            app:cpb_round_border="false" />
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_margin="4dp"
+            app:cardCornerRadius="50dp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/imgIngPet"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/txtIngArriveRemainTime"
+                android:layout_width="match_parent"
+                android:layout_gravity="bottom"
+                android:layout_height="18dp"
+                android:fontFamily="@font/pretendard_bold"
+                android:textSize="11dp"
+                android:background="#d87a32"
+                android:textColor="#ffffff"
+                android:gravity="center"
+                tools:text="2분"/>
+
+
+
+        </androidx.cardview.widget.CardView>
+
+
+
+
+    </FrameLayout>
+
+</LinearLayout>

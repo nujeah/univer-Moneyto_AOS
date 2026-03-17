@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:gravity="center_vertical"
+    android:layout_height="wrap_content">
+
+
+
+   <androidx.appcompat.widget.LinearLayoutCompat
+       android:layout_width="match_parent"
+       android:orientation="vertical"
+       android:gravity="center"
+       android:layout_height="wrap_content">
+
+
+       <androidx.cardview.widget.CardView
+           android:layout_margin="1dp"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           app:cardCornerRadius="12dp"
+           app:cardElevation="0dp"
+           >
+           <androidx.constraintlayout.widget.ConstraintLayout
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content">
+
+               <androidx.constraintlayout.widget.ConstraintLayout
+                   android:layout_width="0dp"
+                   android:layout_height="0dp"
+                   app:layout_constraintDimensionRatio="1:1"
+                   app:layout_constraintStart_toStartOf="parent"
+                   app:layout_constraintEnd_toEndOf="parent"
+                   android:background="#f8f8f8"
+                   app:layout_constraintTop_toTopOf="parent">
+
+
+                   <androidx.appcompat.widget.AppCompatImageView
+                       android:id="@+id/imgPointCharge"
+                       android:layout_width="0dp"
+                       android:layout_height="0dp"
+                       app:layout_constraintStart_toStartOf="parent"
+                       app:layout_constraintEnd_toEndOf="parent"
+                       app:layout_constraintTop_toTopOf="parent"
+                       app:layout_constraintBottom_toBottomOf="parent"
+                       app:layout_constraintDimensionRatio="1:0.57"
+                       android:background="@drawable/img_charge_1500_p"/>
+
+
+               </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+           </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+       </androidx.cardview.widget.CardView>
+
+       <androidx.appcompat.widget.AppCompatTextView
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:fontFamily="@font/lineseedsansskr_regular"
+           android:minHeight="17dp"
+           android:gravity="center_vertical"
+           android:textSize="13dp"
+           android:layout_marginTop="12dp"
+           android:textColor="#999999"
+           android:text="머니또 포인트 충전"/>
+
+       <androidx.appcompat.widget.AppCompatTextView
+           android:id="@+id/txtProductPointValueTitle"
+           android:layout_marginTop="2dp"
+           android:layout_width="match_parent"
+           android:minHeight="20dp"
+           android:gravity="center_vertical"
+           android:layout_height="wrap_content"
+           android:fontFamily="@font/lineseedsansskr_regular"
+           android:textSize="15dp"
+           android:textColor="#222222"
+           tools:text="머니또 포인트 1,500P"/>
+
+       <androidx.appcompat.widget.LinearLayoutCompat
+           android:layout_marginTop="2dp"
+           android:layout_width="match_parent"
+           android:gravity="center_vertical"
+           android:layout_height="wrap_content">
+
+           <androidx.appcompat.widget.AppCompatImageView
+               android:layout_width="26dp"
+               android:layout_height="26dp"
+               android:background="@drawable/img_won"/>
+
+           <androidx.appcompat.widget.AppCompatTextView
+               android:id="@+id/txtProductPriceTitle"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:fontFamily="@font/lineseedsansskr_bold"
+               android:textSize="15dp"
+               android:layout_marginStart="3dp"
+               android:textColor="#222222"
+               tools:text="1,500원"/>
+
+
+       </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+   </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+
+
+
+
+</androidx.appcompat.widget.LinearLayoutCompat>
